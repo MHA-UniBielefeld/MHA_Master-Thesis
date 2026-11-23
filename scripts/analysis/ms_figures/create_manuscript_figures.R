@@ -1,0 +1,64 @@
+args<-commandArgs(FALSE)
+root<-dirname(normalizePath(sub('^--file=','',grep('^--file=',args,value=TRUE))))
+.libPaths(c(file.path(root,'r_lib'),.libPaths()))
+suppressPackageStartupMessages({library(ggplot2);library(patchwork)})
+out<-file.path(root,'..','..','figures','lcms');dir.create(out,recursive=TRUE,showWarnings=FALSE)
+review<-file.path(root,'manuscript_preview');dir.create(review,showWarnings=FALSE)
+theme_set(theme_classic(base_size=11,base_family='Arial')+theme(panel.grid.major.y=element_line(colour='#EEEEEE',linewidth=.25),
+ axis.line=element_line(colour='black',linewidth=.35),axis.ticks=element_line(colour='black',linewidth=.35),
+ axis.text=element_text(colour='black',size=10),axis.title=element_text(size=11,face='bold'),
+ plot.title=element_text(size=10,face='plain',margin=margin(b=8)),
+ legend.title=element_blank(),legend.position='bottom',legend.text=element_text(size=10),
+ legend.key.width=grid::unit(16,'pt'),plot.tag=element_text(size=10,face='bold'),
+ plot.margin=margin(7,9,5,5)))
+savep<-function(p,n,w=6.3,h=2.9){
+ ggsave(file.path(out,paste0(n,'.pdf')),p,width=w,height=h,device=cairo_pdf,bg='white')
+ ggsave(file.path(review,paste0(n,'.png')),p,width=w,height=h,dpi=220,type='cairo',bg='white')
+}
+readsum<-function(n)read.csv(file.path(root,'extended',paste0(n,'_summary.csv')))
+linep<-function(z,id,mass,pal,raw=FALSE,labels=NULL){
+ z<-z[z$id==id,];if(!is.null(labels))z$group<-unname(labels[z$group]);z$group<-factor(z$group,levels=names(pal))
+ if(raw){z$mean<-z$mean/1e6;z$sd<-z$sd/1e6}
+ ggplot(z,aes(day,mean,colour=group,group=group))+
+ geom_hline(yintercept=0,linewidth=.25,colour='#dedede')+
+ geom_errorbar(aes(ymin=mean-sd,ymax=mean+sd),width=.10,linewidth=.35,alpha=.65,na.rm=TRUE)+
+ geom_line(linewidth=.6,na.rm=TRUE)+geom_point(shape=21,fill='white',size=1.6,stroke=.55,na.rm=TRUE)+
+ scale_colour_manual(labels=function(x)gsub('WT|AX2','AX2',x),values=pal,drop=FALSE)+scale_x_continuous(breaks=sort(unique(z$day)))+
+ scale_y_continuous(labels=scales::label_number())+
+ labs(x='Cultivation time (d)',y=if(raw)expression(bold('Peak area ('*10^6*')'))else'Peak area / internal standard',title=paste('m/z',mass))
+}
+pal<-c(BHET='#1B9E77',PET='#D95F02',HL5='#7570B3')
+pair<-c('AX2'='#1B9E77','Cell-free'='#777777');labsPair<-c(BW='AX2',BHET='Cell-free')
+z<-readsum('01_initial_products')
+p<-(linep(z,88,'209.04550',pal,TRUE)|linep(z,77,'165.01936',pal,TRUE))+plot_layout(guides='collect')+plot_annotation(tag_levels='A')
+savep(p,'screening_products',h=3.1)
+z<-readsum('02_TPA_endpoint');z$condition<-factor(z$group,levels=c('TA','TAWT'),labels=c('Cell-free','AX2'))
+p<-ggplot(z,aes(condition,mean,colour=condition))+geom_errorbar(aes(ymin=mean-sd,ymax=mean+sd),width=.12,linewidth=.5)+
+ geom_point(size=2.8)+scale_colour_manual(labels=function(x)gsub('WT|AX2','AX2',x),values=c('Cell-free'='#777777','AX2'='#E6AB02'))+
+ scale_y_continuous(limits=c(0,NA),labels=scales::label_number(accuracy=.01),expand=expansion(mult=c(.02,.10)))+
+ labs(x=NULL,y='Peak area / internal standard',title='m/z 165.01937')+theme(legend.position='none')
+savep(p,'tpa_endpoint',w=3.4,h=2.7)
+z<-readsum('03_april_BHET_conversion')
+p<-(linep(z,996,'299.07732',pair,labels=labsPair)|linep(z,949,'209.04552',pair,labels=labsPair))+plot_layout(guides='collect')+plot_annotation(tag_levels='A')
+savep(p,'bhet_timecourse',h=3.1)
+z<-readsum('11_may_BHET_timecourse')
+p<-(linep(z,614,'299.07727',c(BHET='#1B9E77',WT='#7570B3'))|linep(z,516,'209.04552',c(BHET='#1B9E77',WT='#7570B3')))+plot_layout(guides='collect')+plot_annotation(tag_levels='A')
+savep(p,'may_timecourse',h=3.1)
+z<-readsum('07_initial_PET_associated')
+p<-(linep(z,122,'265.14792',pal,TRUE)|linep(z,141,'293.17850',pal,TRUE))+plot_layout(guides='collect')+plot_annotation(tag_levels='A')
+savep(p,'pet_associated',h=3.1)
+z<-readsum('08_april_same_mass_peaks')
+p<-(linep(z,949,'209.04552 | 6.434 min',pair,labels=labsPair)|linep(z,1016,'209.04553 | 6.821 min',pair,labels=labsPair))+plot_layout(guides='collect')+plot_annotation(tag_levels='A')
+savep(p,'retention_peaks',h=3.1)
+z<-readsum('13_BHET_endpoint')
+ps<-lapply(c(904,804,913),function(i){
+ a<-z[z$id==i,];a$condition<-factor(a$group,levels=c('BHET','BW'),labels=c('Cell-free','AX2'))
+ ggplot(a,aes(condition,mean,colour=condition))+geom_errorbar(aes(ymin=mean-sd,ymax=mean+sd),width=.13,linewidth=.45)+
+ geom_point(size=2.2)+scale_colour_manual(labels=function(x)gsub('WT|AX2','AX2',x),values=pair)+scale_y_continuous(limits=c(0,NA),labels=scales::label_number())+
+ labs(x=NULL,y='Peak area / internal standard',title=c('904'='m/z 299.07764','804'='m/z 209.04553','913'='m/z 209.04556')[as.character(i)])+theme(legend.position='none')
+})
+savep(wrap_plots(ps,nrow=1)+plot_annotation(tag_levels='A'),'bhet_endpoint',w=7.2,h=3.1)
+z<-readsum('04_initial_BHET_ions')
+p<-(linep(z,97,'253.07174',pal,TRUE)|linep(z,96,'299.07729',pal,TRUE))+plot_layout(guides='collect')+plot_annotation(tag_levels='A')
+savep(p,'screening_bhet_ions',h=3.1)
+cat('Manuscript figures exported.\n')

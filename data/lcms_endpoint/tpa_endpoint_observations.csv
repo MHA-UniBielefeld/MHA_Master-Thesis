@@ -1,0 +1,7 @@
+"experiment_id","sample_id","feature_id","condition","time_d","value","mz","unit"
+20260427,"TA1.raw",696,"TA",5,0.0607932379713914,165.01937,"peak_area_to_internal_standard_ratio"
+20260427,"TA2.raw",696,"TA",5,0.112180227760356,165.01937,"peak_area_to_internal_standard_ratio"
+20260427,"TA3.raw",696,"TA",5,0.0904059625753251,165.01937,"peak_area_to_internal_standard_ratio"
+20260427,"TAWT1.raw",696,"TAWT",5,0.0405405405405405,165.01937,"peak_area_to_internal_standard_ratio"
+20260427,"TAWT2.raw",696,"TAWT",5,0.0104617311003287,165.01937,"peak_area_to_internal_standard_ratio"
+20260427,"TAWT3.raw",696,"TAWT",5,0.0187078563587894,165.01937,"peak_area_to_internal_standard_ratio"

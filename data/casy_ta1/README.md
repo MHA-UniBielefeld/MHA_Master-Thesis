@@ -1,0 +1,2 @@
+# casy ta1  CASY cell concentration and viability in the first TPA comparison. The plotted cultures contain cells; three flasks per condition and day.  See the [shared data dictionary](../README.md) for column definitions, units, condition codes and replicate structure. All values are final plotting values; empty fields are missing, not zero.  | Table | Rows | Observation | |---|---:|---|
+| [observations.csv](observations.csv) | 108 | One flask, time and measurement |

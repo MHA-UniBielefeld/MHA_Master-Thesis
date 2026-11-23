@@ -1,0 +1,3 @@
+# lcms later timecourse  Later BHET culture time course with an AX2 medium comparator. The final tables contain the two selected mass-feature trajectories.  See the [shared data dictionary](../README.md) for column definitions, units, condition codes and replicate structure. All values are final plotting values; empty fields are missing, not zero.  | Table | Rows | Observation | |---|---:|---|
+| [may_timecourse_observations.csv](may_timecourse_observations.csv) | 48 | One sample and LC-MS feature |
+| [may_timecourse_summary.csv](may_timecourse_summary.csv) | 16 | One condition, time and LC-MS feature |

@@ -1,0 +1,73 @@
+"method","particle_type","n_images","n_chambers","metric","value"
+"Cellpose","PET",77,12,"mae",2.83116883116883
+"Cellpose + RF","PET",77,12,"mae",4.11047785324675
+"Classical","PET",77,12,"mae",72.7142857142857
+"Fine-tuned CNN","PET",77,12,"mae",1.02861201558442
+"Frozen CNN","PET",77,12,"mae",1.75618072961039
+"Frozen CNN + SD","PET",77,12,"mae",2.02482536428571
+"Cellpose","Silica",79,10,"mae",16.0886075949367
+"Cellpose + RF","Silica",79,10,"mae",7.09725535443038
+"Classical","Silica",79,10,"mae",35.620253164557
+"Fine-tuned CNN","Silica",79,10,"mae",1.43141811772152
+"Frozen CNN","Silica",79,10,"mae",2.12538273759494
+"Frozen CNN + SD","Silica",79,10,"mae",2.29837497278481
+"Cellpose","All",156,22,"mae",9.5448717948718
+"Cellpose + RF","All",156,22,"mae",5.62301261346154
+"Classical","All",156,22,"mae",53.9294871794872
+"Fine-tuned CNN","All",156,22,"mae",1.23259715705128
+"Frozen CNN","All",156,22,"mae",1.94314841314103
+"Frozen CNN + SD","All",156,22,"mae",2.16335369166667
+"Cellpose","PET",77,12,"rmse",4.11837819548411
+"Cellpose + RF","PET",77,12,"rmse",13.7282370059218
+"Classical","PET",77,12,"rmse",83.6907572981799
+"Fine-tuned CNN","PET",77,12,"rmse",2.29760892292464
+"Frozen CNN","PET",77,12,"rmse",2.94366156741745
+"Frozen CNN + SD","PET",77,12,"rmse",4.48531463672531
+"Cellpose","Silica",79,10,"rmse",45.3884778776578
+"Cellpose + RF","Silica",79,10,"rmse",20.8541654931535
+"Classical","Silica",79,10,"rmse",52.831712762485
+"Fine-tuned CNN","Silica",79,10,"rmse",1.97700546259294
+"Frozen CNN","Silica",79,10,"rmse",2.72706823890521
+"Frozen CNN + SD","Silica",79,10,"rmse",2.96170263596924
+"Cellpose","All",156,22,"rmse",32.4289163461349
+"Cellpose + RF","All",156,22,"rmse",17.6991538049646
+"Classical","All",156,22,"rmse",69.790115750085
+"Fine-tuned CNN","All",156,22,"rmse",2.1412598407258
+"Frozen CNN","All",156,22,"rmse",2.83604459659066
+"Frozen CNN + SD","All",156,22,"rmse",3.79105946127436
+"Cellpose","PET",77,12,"bias",-2.54545454545455
+"Cellpose + RF","PET",77,12,"bias",-2.26933565324675
+"Classical","PET",77,12,"bias",71.2077922077922
+"Fine-tuned CNN","PET",77,12,"bias",-0.159598215584416
+"Frozen CNN","PET",77,12,"bias",0.318486784155844
+"Frozen CNN + SD","PET",77,12,"bias",-0.00197350324675334
+"Cellpose","Silica",79,10,"bias",7.81012658227848
+"Cellpose + RF","Silica",79,10,"bias",3.18590758227848
+"Classical","Silica",79,10,"bias",35.4430379746835
+"Fine-tuned CNN","Silica",79,10,"bias",-0.179934732911392
+"Frozen CNN","Silica",79,10,"bias",0.115159388987342
+"Frozen CNN + SD","Silica",79,10,"bias",-0.354587489240506
+"Cellpose","All",156,22,"bias",2.69871794871795
+"Cellpose + RF","All",156,22,"bias",0.493255472435897
+"Classical","All",156,22,"bias",53.0961538461538
+"Fine-tuned CNN","All",156,22,"bias",-0.169896836538462
+"Frozen CNN","All",156,22,"bias",0.215519705833333
+"Frozen CNN + SD","All",156,22,"bias",-0.180540842307692
+"Cellpose","PET",77,12,"median_absolute_error",2
+"Cellpose + RF","PET",77,12,"median_absolute_error",1.26005
+"Classical","PET",77,12,"median_absolute_error",58
+"Fine-tuned CNN","PET",77,12,"median_absolute_error",0.546875
+"Frozen CNN","PET",77,12,"median_absolute_error",1.1225414
+"Frozen CNN + SD","PET",77,12,"median_absolute_error",1.377348
+"Cellpose","Silica",79,10,"median_absolute_error",5
+"Cellpose + RF","Silica",79,10,"median_absolute_error",2.176
+"Classical","Silica",79,10,"median_absolute_error",24
+"Fine-tuned CNN","Silica",79,10,"median_absolute_error",0.984375
+"Frozen CNN","Silica",79,10,"median_absolute_error",1.668076
+"Frozen CNN + SD","Silica",79,10,"median_absolute_error",1.8721123
+"Cellpose","All",156,22,"median_absolute_error",3
+"Cellpose + RF","All",156,22,"median_absolute_error",2.008035
+"Classical","All",156,22,"median_absolute_error",46.5
+"Fine-tuned CNN","All",156,22,"median_absolute_error",0.71484375
+"Frozen CNN","All",156,22,"median_absolute_error",1.3779393
+"Frozen CNN + SD","All",156,22,"median_absolute_error",1.5296483

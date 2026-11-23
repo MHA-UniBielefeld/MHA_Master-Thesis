@@ -1,0 +1,2 @@
+# neural network  Predictions from the final fine-tuned and frozen CNN models for 3,219 labelled images. Always select the intended split before calculating evaluation metrics.  See the [shared data dictionary](../README.md) for column definitions, units, condition codes and replicate structure. All values are final plotting values; empty fields are missing, not zero.  | Table | Rows | Observation | |---|---:|---|
+| [predictions.csv](predictions.csv) | 9657 | One image and counting model |

@@ -1,0 +1,7 @@
+"feature_id","condition","time_d","n","mean","sd","mz","unit"
+804,"BHET",5,3,0.593398151435756,0.130147931352887,209.04553,"peak_area_to_internal_standard_ratio"
+904,"BHET",5,3,0.103321397350879,0.00737095882603842,299.07764,"peak_area_to_internal_standard_ratio"
+913,"BHET",5,3,0.195205804714427,0.0388263725669874,209.04556,"peak_area_to_internal_standard_ratio"
+804,"BW",5,2,0.66445538381151,0.206099897298411,209.04553,"peak_area_to_internal_standard_ratio"
+904,"BW",5,2,0.0230895119600984,0.000745445352841924,299.07764,"peak_area_to_internal_standard_ratio"
+913,"BW",5,2,0.051716076786734,0.00904568328914792,209.04556,"peak_area_to_internal_standard_ratio"

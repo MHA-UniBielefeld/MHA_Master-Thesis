@@ -1,0 +1,937 @@
+"id","chamber_id","particle_type","manual_count","predicted_count","method","error","absolute_error"
+"PET_serie_066_t_01",66,"PET",4,195,"Classical",191,191
+"PET_serie_066_t_06",66,"PET",14,72,"Classical",58,58
+"PET_serie_066_t_10",66,"PET",11,75,"Classical",64,64
+"PET_serie_066_t_14",66,"PET",6,61,"Classical",55,55
+"PET_serie_066_t_18",66,"PET",1,152,"Classical",151,151
+"PET_serie_066_t_23",66,"PET",2,64,"Classical",62,62
+"PET_serie_072_t_01",72,"PET",7,110,"Classical",103,103
+"PET_serie_072_t_05",72,"PET",22,59,"Classical",37,37
+"PET_serie_072_t_08",72,"PET",41,68,"Classical",27,27
+"PET_serie_072_t_12",72,"PET",58,72,"Classical",14,14
+"PET_serie_072_t_16",72,"PET",55,60,"Classical",5,5
+"PET_serie_072_t_22",72,"PET",85,50,"Classical",-35,35
+"PET_serie_072_t_23",72,"PET",81,58,"Classical",-23,23
+"PET_serie_077_t_01",77,"PET",7,152,"Classical",145,145
+"PET_serie_077_t_04",77,"PET",17,68,"Classical",51,51
+"PET_serie_077_t_10",77,"PET",9,75,"Classical",66,66
+"PET_serie_077_t_14",77,"PET",10,70,"Classical",60,60
+"PET_serie_077_t_22",77,"PET",2,74,"Classical",72,72
+"PET_serie_077_t_23",77,"PET",2,62,"Classical",60,60
+"PET_serie_080_t_01",80,"PET",3,119,"Classical",116,116
+"PET_serie_080_t_05",80,"PET",13,68,"Classical",55,55
+"PET_serie_080_t_11",80,"PET",24,61,"Classical",37,37
+"PET_serie_080_t_14",80,"PET",18,56,"Classical",38,38
+"PET_serie_080_t_19",80,"PET",10,45,"Classical",35,35
+"PET_serie_080_t_23",80,"PET",5,46,"Classical",41,41
+"PET_serie_082_t_01",82,"PET",3,148,"Classical",145,145
+"PET_serie_082_t_05",82,"PET",13,52,"Classical",39,39
+"PET_serie_082_t_09",82,"PET",18,66,"Classical",48,48
+"PET_serie_082_t_12",82,"PET",8,66,"Classical",58,58
+"PET_serie_082_t_16",82,"PET",8,51,"Classical",43,43
+"PET_serie_082_t_19",82,"PET",3,59,"Classical",56,56
+"PET_serie_082_t_23",82,"PET",0,129,"Classical",129,129
+"PET_serie_098_t_01",98,"PET",2,160,"Classical",158,158
+"PET_serie_098_t_06",98,"PET",8,70,"Classical",62,62
+"PET_serie_098_t_10",98,"PET",5,57,"Classical",52,52
+"PET_serie_098_t_14",98,"PET",6,62,"Classical",56,56
+"PET_serie_098_t_21",98,"PET",0,117,"Classical",117,117
+"PET_serie_098_t_23",98,"PET",0,107,"Classical",107,107
+"PET_serie_102_t_01",102,"PET",1,86,"Classical",85,85
+"PET_serie_102_t_05",102,"PET",3,35,"Classical",32,32
+"PET_serie_102_t_08",102,"PET",1,40,"Classical",39,39
+"PET_serie_102_t_12",102,"PET",2,38,"Classical",36,36
+"PET_serie_102_t_16",102,"PET",3,40,"Classical",37,37
+"PET_serie_102_t_20",102,"PET",0,38,"Classical",38,38
+"PET_serie_102_t_23",102,"PET",0,47,"Classical",47,47
+"PET_serie_110_t_01",110,"PET",4,157,"Classical",153,153
+"PET_serie_110_t_04",110,"PET",8,57,"Classical",49,49
+"PET_serie_110_t_08",110,"PET",4,63,"Classical",59,59
+"PET_serie_110_t_12",110,"PET",5,54,"Classical",49,49
+"PET_serie_110_t_16",110,"PET",4,60,"Classical",56,56
+"PET_serie_110_t_19",110,"PET",4,63,"Classical",59,59
+"PET_serie_110_t_23",110,"PET",0,166,"Classical",166,166
+"PET_serie_112_t_01",112,"PET",4,101,"Classical",97,97
+"PET_serie_112_t_03",112,"PET",14,53,"Classical",39,39
+"PET_serie_112_t_10",112,"PET",9,59,"Classical",50,50
+"PET_serie_112_t_14",112,"PET",11,44,"Classical",33,33
+"PET_serie_112_t_22",112,"PET",0,47,"Classical",47,47
+"PET_serie_112_t_23",112,"PET",0,44,"Classical",44,44
+"PET_serie_121_t_01",121,"PET",7,149,"Classical",142,142
+"PET_serie_121_t_02",121,"PET",11,70,"Classical",59,59
+"PET_serie_121_t_08",121,"PET",7,69,"Classical",62,62
+"PET_serie_121_t_12",121,"PET",8,88,"Classical",80,80
+"PET_serie_121_t_16",121,"PET",8,94,"Classical",86,86
+"PET_serie_121_t_19",121,"PET",4,94,"Classical",90,90
+"PET_serie_121_t_23",121,"PET",2,92,"Classical",90,90
+"PET_serie_126_t_01",126,"PET",4,120,"Classical",116,116
+"PET_serie_126_t_07",126,"PET",17,64,"Classical",47,47
+"PET_serie_126_t_10",126,"PET",8,73,"Classical",65,65
+"PET_serie_126_t_14",126,"PET",6,71,"Classical",65,65
+"PET_serie_126_t_22",126,"PET",0,126,"Classical",126,126
+"PET_serie_126_t_23",126,"PET",0,133,"Classical",133,133
+"PET_serie_137_t_01",137,"PET",6,111,"Classical",105,105
+"PET_serie_137_t_03",137,"PET",12,65,"Classical",53,53
+"PET_serie_137_t_10",137,"PET",6,52,"Classical",46,46
+"PET_serie_137_t_14",137,"PET",9,58,"Classical",49,49
+"PET_serie_137_t_21",137,"PET",0,149,"Classical",149,149
+"PET_serie_137_t_23",137,"PET",0,150,"Classical",150,150
+"Silica_serie_002_t_01",2,"Silica",9,36,"Classical",27,27
+"Silica_serie_002_t_04",2,"Silica",29,52,"Classical",23,23
+"Silica_serie_002_t_07",2,"Silica",36,37,"Classical",1,1
+"Silica_serie_002_t_10",2,"Silica",27,43,"Classical",16,16
+"Silica_serie_002_t_14",2,"Silica",31,40,"Classical",9,9
+"Silica_serie_002_t_17",2,"Silica",26,38,"Classical",12,12
+"Silica_serie_002_t_20",2,"Silica",24,36,"Classical",12,12
+"Silica_serie_002_t_23",2,"Silica",17,30,"Classical",13,13
+"Silica_serie_009_t_01",9,"Silica",1,71,"Classical",70,70
+"Silica_serie_009_t_04",9,"Silica",3,76,"Classical",73,73
+"Silica_serie_009_t_07",9,"Silica",7,62,"Classical",55,55
+"Silica_serie_009_t_10",9,"Silica",6,56,"Classical",50,50
+"Silica_serie_009_t_14",9,"Silica",4,66,"Classical",62,62
+"Silica_serie_009_t_17",9,"Silica",5,56,"Classical",51,51
+"Silica_serie_009_t_20",9,"Silica",5,65,"Classical",60,60
+"Silica_serie_009_t_23",9,"Silica",0,86,"Classical",86,86
+"Silica_serie_010_t_01",10,"Silica",3,33,"Classical",30,30
+"Silica_serie_010_t_04",10,"Silica",4,67,"Classical",63,63
+"Silica_serie_010_t_07",10,"Silica",4,68,"Classical",64,64
+"Silica_serie_010_t_09",10,"Silica",8,64,"Classical",56,56
+"Silica_serie_010_t_14",10,"Silica",6,58,"Classical",52,52
+"Silica_serie_010_t_17",10,"Silica",5,50,"Classical",45,45
+"Silica_serie_010_t_22",10,"Silica",2,70,"Classical",68,68
+"Silica_serie_010_t_23",10,"Silica",2,69,"Classical",67,67
+"Silica_serie_025_t_01",25,"Silica",1,65,"Classical",64,64
+"Silica_serie_025_t_04",25,"Silica",1,181,"Classical",180,180
+"Silica_serie_025_t_07",25,"Silica",2,112,"Classical",110,110
+"Silica_serie_025_t_09",25,"Silica",4,55,"Classical",51,51
+"Silica_serie_025_t_14",25,"Silica",3,60,"Classical",57,57
+"Silica_serie_025_t_17",25,"Silica",3,71,"Classical",68,68
+"Silica_serie_025_t_22",25,"Silica",0,202,"Classical",202,202
+"Silica_serie_025_t_23",25,"Silica",0,203,"Classical",203,203
+"Silica_serie_033_t_01",33,"Silica",14,36,"Classical",22,22
+"Silica_serie_033_t_04",33,"Silica",45,51,"Classical",6,6
+"Silica_serie_033_t_07",33,"Silica",42,51,"Classical",9,9
+"Silica_serie_033_t_11",33,"Silica",52,45,"Classical",-7,7
+"Silica_serie_033_t_14",33,"Silica",43,45,"Classical",2,2
+"Silica_serie_033_t_17",33,"Silica",47,50,"Classical",3,3
+"Silica_serie_033_t_20",33,"Silica",48,49,"Classical",1,1
+"Silica_serie_033_t_23",33,"Silica",41,41,"Classical",0,0
+"Silica_serie_042_t_01",42,"Silica",3,28,"Classical",25,25
+"Silica_serie_042_t_04",42,"Silica",12,46,"Classical",34,34
+"Silica_serie_042_t_08",42,"Silica",15,47,"Classical",32,32
+"Silica_serie_042_t_12",42,"Silica",25,34,"Classical",9,9
+"Silica_serie_042_t_14",42,"Silica",25,31,"Classical",6,6
+"Silica_serie_042_t_17",42,"Silica",23,41,"Classical",18,18
+"Silica_serie_042_t_20",42,"Silica",20,29,"Classical",9,9
+"Silica_serie_042_t_23",42,"Silica",20,36,"Classical",16,16
+"Silica_serie_048_t_01",48,"Silica",6,37,"Classical",31,31
+"Silica_serie_048_t_05",48,"Silica",23,51,"Classical",28,28
+"Silica_serie_048_t_09",48,"Silica",32,54,"Classical",22,22
+"Silica_serie_048_t_12",48,"Silica",32,33,"Classical",1,1
+"Silica_serie_048_t_16",48,"Silica",28,40,"Classical",12,12
+"Silica_serie_048_t_19",48,"Silica",28,52,"Classical",24,24
+"Silica_serie_048_t_23",48,"Silica",25,39,"Classical",14,14
+"Silica_serie_050_t_01",50,"Silica",6,38,"Classical",32,32
+"Silica_serie_050_t_05",50,"Silica",24,50,"Classical",26,26
+"Silica_serie_050_t_07",50,"Silica",21,47,"Classical",26,26
+"Silica_serie_050_t_10",50,"Silica",19,37,"Classical",18,18
+"Silica_serie_050_t_14",50,"Silica",17,42,"Classical",25,25
+"Silica_serie_050_t_17",50,"Silica",17,33,"Classical",16,16
+"Silica_serie_050_t_20",50,"Silica",19,27,"Classical",8,8
+"Silica_serie_050_t_23",50,"Silica",20,34,"Classical",14,14
+"Silica_serie_056_t_01",56,"Silica",6,37,"Classical",31,31
+"Silica_serie_056_t_04",56,"Silica",21,45,"Classical",24,24
+"Silica_serie_056_t_07",56,"Silica",22,44,"Classical",22,22
+"Silica_serie_056_t_10",56,"Silica",26,44,"Classical",18,18
+"Silica_serie_056_t_13",56,"Silica",30,38,"Classical",8,8
+"Silica_serie_056_t_17",56,"Silica",22,35,"Classical",13,13
+"Silica_serie_056_t_20",56,"Silica",24,48,"Classical",24,24
+"Silica_serie_056_t_23",56,"Silica",25,39,"Classical",14,14
+"Silica_serie_058_t_01",58,"Silica",4,27,"Classical",23,23
+"Silica_serie_058_t_04",58,"Silica",20,41,"Classical",21,21
+"Silica_serie_058_t_08",58,"Silica",27,48,"Classical",21,21
+"Silica_serie_058_t_10",58,"Silica",20,44,"Classical",24,24
+"Silica_serie_058_t_14",58,"Silica",21,32,"Classical",11,11
+"Silica_serie_058_t_17",58,"Silica",22,54,"Classical",32,32
+"Silica_serie_058_t_20",58,"Silica",21,36,"Classical",15,15
+"Silica_serie_058_t_23",58,"Silica",18,35,"Classical",17,17
+"PET_serie_066_t_01",66,"PET",4,2,"Cellpose",-2,2
+"PET_serie_066_t_06",66,"PET",14,8,"Cellpose",-6,6
+"PET_serie_066_t_10",66,"PET",11,10,"Cellpose",-1,1
+"PET_serie_066_t_14",66,"PET",6,5,"Cellpose",-1,1
+"PET_serie_066_t_18",66,"PET",1,1,"Cellpose",0,0
+"PET_serie_066_t_23",66,"PET",2,2,"Cellpose",0,0
+"PET_serie_072_t_01",72,"PET",7,0,"Cellpose",-7,7
+"PET_serie_072_t_05",72,"PET",22,12,"Cellpose",-10,10
+"PET_serie_072_t_08",72,"PET",41,29,"Cellpose",-12,12
+"PET_serie_072_t_12",72,"PET",58,57,"Cellpose",-1,1
+"PET_serie_072_t_16",72,"PET",55,57,"Cellpose",2,2
+"PET_serie_072_t_22",72,"PET",85,84,"Cellpose",-1,1
+"PET_serie_072_t_23",72,"PET",81,77,"Cellpose",-4,4
+"PET_serie_077_t_01",77,"PET",7,6,"Cellpose",-1,1
+"PET_serie_077_t_04",77,"PET",17,4,"Cellpose",-13,13
+"PET_serie_077_t_10",77,"PET",9,8,"Cellpose",-1,1
+"PET_serie_077_t_14",77,"PET",10,7,"Cellpose",-3,3
+"PET_serie_077_t_22",77,"PET",2,1,"Cellpose",-1,1
+"PET_serie_077_t_23",77,"PET",2,1,"Cellpose",-1,1
+"PET_serie_080_t_01",80,"PET",3,1,"Cellpose",-2,2
+"PET_serie_080_t_05",80,"PET",13,7,"Cellpose",-6,6
+"PET_serie_080_t_11",80,"PET",24,21,"Cellpose",-3,3
+"PET_serie_080_t_14",80,"PET",18,11,"Cellpose",-7,7
+"PET_serie_080_t_19",80,"PET",10,5,"Cellpose",-5,5
+"PET_serie_080_t_23",80,"PET",5,3,"Cellpose",-2,2
+"PET_serie_082_t_01",82,"PET",3,0,"Cellpose",-3,3
+"PET_serie_082_t_05",82,"PET",13,11,"Cellpose",-2,2
+"PET_serie_082_t_09",82,"PET",18,12,"Cellpose",-6,6
+"PET_serie_082_t_12",82,"PET",8,6,"Cellpose",-2,2
+"PET_serie_082_t_16",82,"PET",8,7,"Cellpose",-1,1
+"PET_serie_082_t_19",82,"PET",3,3,"Cellpose",0,0
+"PET_serie_082_t_23",82,"PET",0,0,"Cellpose",0,0
+"PET_serie_098_t_01",98,"PET",2,0,"Cellpose",-2,2
+"PET_serie_098_t_06",98,"PET",8,3,"Cellpose",-5,5
+"PET_serie_098_t_10",98,"PET",5,1,"Cellpose",-4,4
+"PET_serie_098_t_14",98,"PET",6,2,"Cellpose",-4,4
+"PET_serie_098_t_21",98,"PET",0,2,"Cellpose",2,2
+"PET_serie_098_t_23",98,"PET",0,0,"Cellpose",0,0
+"PET_serie_102_t_01",102,"PET",1,0,"Cellpose",-1,1
+"PET_serie_102_t_05",102,"PET",3,3,"Cellpose",0,0
+"PET_serie_102_t_08",102,"PET",1,1,"Cellpose",0,0
+"PET_serie_102_t_12",102,"PET",2,3,"Cellpose",1,1
+"PET_serie_102_t_16",102,"PET",3,2,"Cellpose",-1,1
+"PET_serie_102_t_20",102,"PET",0,1,"Cellpose",1,1
+"PET_serie_102_t_23",102,"PET",0,0,"Cellpose",0,0
+"PET_serie_110_t_01",110,"PET",4,5,"Cellpose",1,1
+"PET_serie_110_t_04",110,"PET",8,7,"Cellpose",-1,1
+"PET_serie_110_t_08",110,"PET",4,2,"Cellpose",-2,2
+"PET_serie_110_t_12",110,"PET",5,3,"Cellpose",-2,2
+"PET_serie_110_t_16",110,"PET",4,4,"Cellpose",0,0
+"PET_serie_110_t_19",110,"PET",4,3,"Cellpose",-1,1
+"PET_serie_110_t_23",110,"PET",0,1,"Cellpose",1,1
+"PET_serie_112_t_01",112,"PET",4,1,"Cellpose",-3,3
+"PET_serie_112_t_03",112,"PET",14,5,"Cellpose",-9,9
+"PET_serie_112_t_10",112,"PET",9,4,"Cellpose",-5,5
+"PET_serie_112_t_14",112,"PET",11,4,"Cellpose",-7,7
+"PET_serie_112_t_22",112,"PET",0,0,"Cellpose",0,0
+"PET_serie_112_t_23",112,"PET",0,0,"Cellpose",0,0
+"PET_serie_121_t_01",121,"PET",7,2,"Cellpose",-5,5
+"PET_serie_121_t_02",121,"PET",11,6,"Cellpose",-5,5
+"PET_serie_121_t_08",121,"PET",7,3,"Cellpose",-4,4
+"PET_serie_121_t_12",121,"PET",8,6,"Cellpose",-2,2
+"PET_serie_121_t_16",121,"PET",8,1,"Cellpose",-7,7
+"PET_serie_121_t_19",121,"PET",4,1,"Cellpose",-3,3
+"PET_serie_121_t_23",121,"PET",2,2,"Cellpose",0,0
+"PET_serie_126_t_01",126,"PET",4,5,"Cellpose",1,1
+"PET_serie_126_t_07",126,"PET",17,8,"Cellpose",-9,9
+"PET_serie_126_t_10",126,"PET",8,7,"Cellpose",-1,1
+"PET_serie_126_t_14",126,"PET",6,6,"Cellpose",0,0
+"PET_serie_126_t_22",126,"PET",0,0,"Cellpose",0,0
+"PET_serie_126_t_23",126,"PET",0,0,"Cellpose",0,0
+"PET_serie_137_t_01",137,"PET",6,4,"Cellpose",-2,2
+"PET_serie_137_t_03",137,"PET",12,4,"Cellpose",-8,8
+"PET_serie_137_t_10",137,"PET",6,3,"Cellpose",-3,3
+"PET_serie_137_t_14",137,"PET",9,2,"Cellpose",-7,7
+"PET_serie_137_t_21",137,"PET",0,0,"Cellpose",0,0
+"PET_serie_137_t_23",137,"PET",0,2,"Cellpose",2,2
+"Silica_serie_002_t_01",2,"Silica",9,73,"Cellpose",64,64
+"Silica_serie_002_t_04",2,"Silica",29,8,"Cellpose",-21,21
+"Silica_serie_002_t_07",2,"Silica",36,23,"Cellpose",-13,13
+"Silica_serie_002_t_10",2,"Silica",27,24,"Cellpose",-3,3
+"Silica_serie_002_t_14",2,"Silica",31,24,"Cellpose",-7,7
+"Silica_serie_002_t_17",2,"Silica",26,25,"Cellpose",-1,1
+"Silica_serie_002_t_20",2,"Silica",24,19,"Cellpose",-5,5
+"Silica_serie_002_t_23",2,"Silica",17,12,"Cellpose",-5,5
+"Silica_serie_009_t_01",9,"Silica",1,282,"Cellpose",281,281
+"Silica_serie_009_t_04",9,"Silica",3,5,"Cellpose",2,2
+"Silica_serie_009_t_07",9,"Silica",7,0,"Cellpose",-7,7
+"Silica_serie_009_t_10",9,"Silica",6,8,"Cellpose",2,2
+"Silica_serie_009_t_14",9,"Silica",4,2,"Cellpose",-2,2
+"Silica_serie_009_t_17",9,"Silica",5,3,"Cellpose",-2,2
+"Silica_serie_009_t_20",9,"Silica",5,2,"Cellpose",-3,3
+"Silica_serie_009_t_23",9,"Silica",0,1,"Cellpose",1,1
+"Silica_serie_010_t_01",10,"Silica",3,217,"Cellpose",214,214
+"Silica_serie_010_t_04",10,"Silica",4,0,"Cellpose",-4,4
+"Silica_serie_010_t_07",10,"Silica",4,2,"Cellpose",-2,2
+"Silica_serie_010_t_09",10,"Silica",8,3,"Cellpose",-5,5
+"Silica_serie_010_t_14",10,"Silica",6,5,"Cellpose",-1,1
+"Silica_serie_010_t_17",10,"Silica",5,3,"Cellpose",-2,2
+"Silica_serie_010_t_22",10,"Silica",2,1,"Cellpose",-1,1
+"Silica_serie_010_t_23",10,"Silica",2,1,"Cellpose",-1,1
+"Silica_serie_025_t_01",25,"Silica",1,28,"Cellpose",27,27
+"Silica_serie_025_t_04",25,"Silica",1,1,"Cellpose",0,0
+"Silica_serie_025_t_07",25,"Silica",2,0,"Cellpose",-2,2
+"Silica_serie_025_t_09",25,"Silica",4,3,"Cellpose",-1,1
+"Silica_serie_025_t_14",25,"Silica",3,1,"Cellpose",-2,2
+"Silica_serie_025_t_17",25,"Silica",3,0,"Cellpose",-3,3
+"Silica_serie_025_t_22",25,"Silica",0,0,"Cellpose",0,0
+"Silica_serie_025_t_23",25,"Silica",0,0,"Cellpose",0,0
+"Silica_serie_033_t_01",33,"Silica",14,133,"Cellpose",119,119
+"Silica_serie_033_t_04",33,"Silica",45,34,"Cellpose",-11,11
+"Silica_serie_033_t_07",33,"Silica",42,47,"Cellpose",5,5
+"Silica_serie_033_t_11",33,"Silica",52,53,"Cellpose",1,1
+"Silica_serie_033_t_14",33,"Silica",43,42,"Cellpose",-1,1
+"Silica_serie_033_t_17",33,"Silica",47,45,"Cellpose",-2,2
+"Silica_serie_033_t_20",33,"Silica",48,49,"Cellpose",1,1
+"Silica_serie_033_t_23",33,"Silica",41,41,"Cellpose",0,0
+"Silica_serie_042_t_01",42,"Silica",3,35,"Cellpose",32,32
+"Silica_serie_042_t_04",42,"Silica",12,6,"Cellpose",-6,6
+"Silica_serie_042_t_08",42,"Silica",15,9,"Cellpose",-6,6
+"Silica_serie_042_t_12",42,"Silica",25,19,"Cellpose",-6,6
+"Silica_serie_042_t_14",42,"Silica",25,14,"Cellpose",-11,11
+"Silica_serie_042_t_17",42,"Silica",23,17,"Cellpose",-6,6
+"Silica_serie_042_t_20",42,"Silica",20,13,"Cellpose",-7,7
+"Silica_serie_042_t_23",42,"Silica",20,13,"Cellpose",-7,7
+"Silica_serie_048_t_01",48,"Silica",6,26,"Cellpose",20,20
+"Silica_serie_048_t_05",48,"Silica",23,16,"Cellpose",-7,7
+"Silica_serie_048_t_09",48,"Silica",32,20,"Cellpose",-12,12
+"Silica_serie_048_t_12",48,"Silica",32,19,"Cellpose",-13,13
+"Silica_serie_048_t_16",48,"Silica",28,28,"Cellpose",0,0
+"Silica_serie_048_t_19",48,"Silica",28,28,"Cellpose",0,0
+"Silica_serie_048_t_23",48,"Silica",25,28,"Cellpose",3,3
+"Silica_serie_050_t_01",50,"Silica",6,120,"Cellpose",114,114
+"Silica_serie_050_t_05",50,"Silica",24,12,"Cellpose",-12,12
+"Silica_serie_050_t_07",50,"Silica",21,18,"Cellpose",-3,3
+"Silica_serie_050_t_10",50,"Silica",19,16,"Cellpose",-3,3
+"Silica_serie_050_t_14",50,"Silica",17,10,"Cellpose",-7,7
+"Silica_serie_050_t_17",50,"Silica",17,12,"Cellpose",-5,5
+"Silica_serie_050_t_20",50,"Silica",19,14,"Cellpose",-5,5
+"Silica_serie_050_t_23",50,"Silica",20,15,"Cellpose",-5,5
+"Silica_serie_056_t_01",56,"Silica",6,36,"Cellpose",30,30
+"Silica_serie_056_t_04",56,"Silica",21,13,"Cellpose",-8,8
+"Silica_serie_056_t_07",56,"Silica",22,20,"Cellpose",-2,2
+"Silica_serie_056_t_10",56,"Silica",26,20,"Cellpose",-6,6
+"Silica_serie_056_t_13",56,"Silica",30,22,"Cellpose",-8,8
+"Silica_serie_056_t_17",56,"Silica",22,17,"Cellpose",-5,5
+"Silica_serie_056_t_20",56,"Silica",24,18,"Cellpose",-6,6
+"Silica_serie_056_t_23",56,"Silica",25,21,"Cellpose",-4,4
+"Silica_serie_058_t_01",58,"Silica",4,32,"Cellpose",28,28
+"Silica_serie_058_t_04",58,"Silica",20,13,"Cellpose",-7,7
+"Silica_serie_058_t_08",58,"Silica",27,9,"Cellpose",-18,18
+"Silica_serie_058_t_10",58,"Silica",20,13,"Cellpose",-7,7
+"Silica_serie_058_t_14",58,"Silica",21,13,"Cellpose",-8,8
+"Silica_serie_058_t_17",58,"Silica",22,15,"Cellpose",-7,7
+"Silica_serie_058_t_20",58,"Silica",21,14,"Cellpose",-7,7
+"Silica_serie_058_t_23",58,"Silica",18,12,"Cellpose",-6,6
+"PET_serie_066_t_01",66,"PET",4,4.23232,"Cellpose + RF",0.23232,0.23232
+"PET_serie_066_t_06",66,"PET",14,14.2476,"Cellpose + RF",0.2476,0.2476
+"PET_serie_066_t_10",66,"PET",11,16.8064,"Cellpose + RF",5.8064,5.8064
+"PET_serie_066_t_14",66,"PET",6,8.15572,"Cellpose + RF",2.15572,2.15572
+"PET_serie_066_t_18",66,"PET",1,2.12713,"Cellpose + RF",1.12713,1.12713
+"PET_serie_066_t_23",66,"PET",2,3.63015,"Cellpose + RF",1.63015,1.63015
+"PET_serie_072_t_01",72,"PET",7,3.68357,"Cellpose + RF",-3.31643,3.31643
+"PET_serie_072_t_05",72,"PET",22,21.2089,"Cellpose + RF",-0.7911,0.7911
+"PET_serie_072_t_08",72,"PET",41,36.946,"Cellpose + RF",-4.054,4.054
+"PET_serie_072_t_12",72,"PET",58,43.2483,"Cellpose + RF",-14.7517,14.7517
+"PET_serie_072_t_16",72,"PET",55,43.4782,"Cellpose + RF",-11.5218,11.5218
+"PET_serie_072_t_22",72,"PET",85,0,"Cellpose + RF",-85,85
+"PET_serie_072_t_23",72,"PET",81,0,"Cellpose + RF",-81,81
+"PET_serie_077_t_01",77,"PET",7,6.32404,"Cellpose + RF",-0.67596,0.67596
+"PET_serie_077_t_04",77,"PET",17,11.9627,"Cellpose + RF",-5.0373,5.0373
+"PET_serie_077_t_10",77,"PET",9,12.9277,"Cellpose + RF",3.9277,3.9277
+"PET_serie_077_t_14",77,"PET",10,9.89701,"Cellpose + RF",-0.10299,0.10299
+"PET_serie_077_t_22",77,"PET",2,2.85263,"Cellpose + RF",0.85263,0.85263
+"PET_serie_077_t_23",77,"PET",2,2.78845,"Cellpose + RF",0.78845,0.78845
+"PET_serie_080_t_01",80,"PET",3,4.17926,"Cellpose + RF",1.17926,1.17926
+"PET_serie_080_t_05",80,"PET",13,13.2649,"Cellpose + RF",0.264900000000001,0.264900000000001
+"PET_serie_080_t_11",80,"PET",24,26.8866,"Cellpose + RF",2.8866,2.8866
+"PET_serie_080_t_14",80,"PET",18,15.9684,"Cellpose + RF",-2.0316,2.0316
+"PET_serie_080_t_19",80,"PET",10,6.50594,"Cellpose + RF",-3.49406,3.49406
+"PET_serie_080_t_23",80,"PET",5,4.22059,"Cellpose + RF",-0.77941,0.77941
+"PET_serie_082_t_01",82,"PET",3,3.30108,"Cellpose + RF",0.30108,0.30108
+"PET_serie_082_t_05",82,"PET",13,15.6768,"Cellpose + RF",2.6768,2.6768
+"PET_serie_082_t_09",82,"PET",18,17.7961,"Cellpose + RF",-0.203900000000001,0.203900000000001
+"PET_serie_082_t_12",82,"PET",8,11.019,"Cellpose + RF",3.019,3.019
+"PET_serie_082_t_16",82,"PET",8,9.20421,"Cellpose + RF",1.20421,1.20421
+"PET_serie_082_t_19",82,"PET",3,5.27734,"Cellpose + RF",2.27734,2.27734
+"PET_serie_082_t_23",82,"PET",0,0.243825,"Cellpose + RF",0.243825,0.243825
+"PET_serie_098_t_01",98,"PET",2,1.83207,"Cellpose + RF",-0.16793,0.16793
+"PET_serie_098_t_06",98,"PET",8,7.92905,"Cellpose + RF",-0.0709499999999998,0.0709499999999998
+"PET_serie_098_t_10",98,"PET",5,5.28853,"Cellpose + RF",0.28853,0.28853
+"PET_serie_098_t_14",98,"PET",6,5.69894,"Cellpose + RF",-0.30106,0.30106
+"PET_serie_098_t_21",98,"PET",0,0.814155,"Cellpose + RF",0.814155,0.814155
+"PET_serie_098_t_23",98,"PET",0,0,"Cellpose + RF",0,0
+"PET_serie_102_t_01",102,"PET",1,2.26005,"Cellpose + RF",1.26005,1.26005
+"PET_serie_102_t_05",102,"PET",3,4.81134,"Cellpose + RF",1.81134,1.81134
+"PET_serie_102_t_08",102,"PET",1,2.40718,"Cellpose + RF",1.40718,1.40718
+"PET_serie_102_t_12",102,"PET",2,4.48399,"Cellpose + RF",2.48399,2.48399
+"PET_serie_102_t_16",102,"PET",3,3.64306,"Cellpose + RF",0.64306,0.64306
+"PET_serie_102_t_20",102,"PET",0,2.57235,"Cellpose + RF",2.57235,2.57235
+"PET_serie_102_t_23",102,"PET",0,1.79317,"Cellpose + RF",1.79317,1.79317
+"PET_serie_110_t_01",110,"PET",4,3.86876,"Cellpose + RF",-0.13124,0.13124
+"PET_serie_110_t_04",110,"PET",8,10.2052,"Cellpose + RF",2.2052,2.2052
+"PET_serie_110_t_08",110,"PET",4,5.12991,"Cellpose + RF",1.12991,1.12991
+"PET_serie_110_t_12",110,"PET",5,6.4501,"Cellpose + RF",1.4501,1.4501
+"PET_serie_110_t_16",110,"PET",4,6.78712,"Cellpose + RF",2.78712,2.78712
+"PET_serie_110_t_19",110,"PET",4,4.79315,"Cellpose + RF",0.79315,0.79315
+"PET_serie_110_t_23",110,"PET",0,0.623104,"Cellpose + RF",0.623104,0.623104
+"PET_serie_112_t_01",112,"PET",4,3.96626,"Cellpose + RF",-0.0337399999999999,0.0337399999999999
+"PET_serie_112_t_03",112,"PET",14,10.0081,"Cellpose + RF",-3.9919,3.9919
+"PET_serie_112_t_10",112,"PET",9,6.73712,"Cellpose + RF",-2.26288,2.26288
+"PET_serie_112_t_14",112,"PET",11,7.56568,"Cellpose + RF",-3.43432,3.43432
+"PET_serie_112_t_22",112,"PET",0,0.746994,"Cellpose + RF",0.746994,0.746994
+"PET_serie_112_t_23",112,"PET",0,1.0413,"Cellpose + RF",1.0413,1.0413
+"PET_serie_121_t_01",121,"PET",7,0,"Cellpose + RF",-7,7
+"PET_serie_121_t_02",121,"PET",11,11.4834,"Cellpose + RF",0.4834,0.4834
+"PET_serie_121_t_08",121,"PET",7,7.19092,"Cellpose + RF",0.19092,0.19092
+"PET_serie_121_t_12",121,"PET",8,8.73744,"Cellpose + RF",0.737439999999999,0.737439999999999
+"PET_serie_121_t_16",121,"PET",8,5.39394,"Cellpose + RF",-2.60606,2.60606
+"PET_serie_121_t_19",121,"PET",4,2.84844,"Cellpose + RF",-1.15156,1.15156
+"PET_serie_121_t_23",121,"PET",2,4.01967,"Cellpose + RF",2.01967,2.01967
+"PET_serie_126_t_01",126,"PET",4,6.76589,"Cellpose + RF",2.76589,2.76589
+"PET_serie_126_t_07",126,"PET",17,13.2575,"Cellpose + RF",-3.7425,3.7425
+"PET_serie_126_t_10",126,"PET",8,10.5867,"Cellpose + RF",2.5867,2.5867
+"PET_serie_126_t_14",126,"PET",6,9.81323,"Cellpose + RF",3.81323,3.81323
+"PET_serie_126_t_22",126,"PET",0,0.187311,"Cellpose + RF",0.187311,0.187311
+"PET_serie_126_t_23",126,"PET",0,0.0351057,"Cellpose + RF",0.0351057,0.0351057
+"PET_serie_137_t_01",137,"PET",6,8.21427,"Cellpose + RF",2.21427,2.21427
+"PET_serie_137_t_03",137,"PET",12,8.57422,"Cellpose + RF",-3.42578,3.42578
+"PET_serie_137_t_10",137,"PET",6,5.05563,"Cellpose + RF",-0.94437,0.94437
+"PET_serie_137_t_14",137,"PET",9,5.40172,"Cellpose + RF",-3.59828,3.59828
+"PET_serie_137_t_21",137,"PET",0,0,"Cellpose + RF",0,0
+"PET_serie_137_t_23",137,"PET",0,1.17822,"Cellpose + RF",1.17822,1.17822
+"Silica_serie_002_t_01",2,"Silica",9,0,"Cellpose + RF",-9,9
+"Silica_serie_002_t_04",2,"Silica",29,18.8458,"Cellpose + RF",-10.1542,10.1542
+"Silica_serie_002_t_07",2,"Silica",36,29.9208,"Cellpose + RF",-6.0792,6.0792
+"Silica_serie_002_t_10",2,"Silica",27,29.8658,"Cellpose + RF",2.8658,2.8658
+"Silica_serie_002_t_14",2,"Silica",31,29.4381,"Cellpose + RF",-1.5619,1.5619
+"Silica_serie_002_t_17",2,"Silica",26,26.0802,"Cellpose + RF",0.0802000000000014,0.0802000000000014
+"Silica_serie_002_t_20",2,"Silica",24,21.8939,"Cellpose + RF",-2.1061,2.1061
+"Silica_serie_002_t_23",2,"Silica",17,13.5237,"Cellpose + RF",-3.4763,3.4763
+"Silica_serie_009_t_01",9,"Silica",1,155.662,"Cellpose + RF",154.662,154.662
+"Silica_serie_009_t_04",9,"Silica",3,6.52695,"Cellpose + RF",3.52695,3.52695
+"Silica_serie_009_t_07",9,"Silica",7,3.03553,"Cellpose + RF",-3.96447,3.96447
+"Silica_serie_009_t_10",9,"Silica",6,9.58344,"Cellpose + RF",3.58344,3.58344
+"Silica_serie_009_t_14",9,"Silica",4,4.79757,"Cellpose + RF",0.79757,0.79757
+"Silica_serie_009_t_17",9,"Silica",5,3.94438,"Cellpose + RF",-1.05562,1.05562
+"Silica_serie_009_t_20",9,"Silica",5,3.15991,"Cellpose + RF",-1.84009,1.84009
+"Silica_serie_009_t_23",9,"Silica",0,0.839215,"Cellpose + RF",0.839215,0.839215
+"Silica_serie_010_t_01",10,"Silica",3,89.3238,"Cellpose + RF",86.3238,86.3238
+"Silica_serie_010_t_04",10,"Silica",4,2.65738,"Cellpose + RF",-1.34262,1.34262
+"Silica_serie_010_t_07",10,"Silica",4,4.92621,"Cellpose + RF",0.92621,0.92621
+"Silica_serie_010_t_09",10,"Silica",8,6.78642,"Cellpose + RF",-1.21358,1.21358
+"Silica_serie_010_t_14",10,"Silica",6,7.86668,"Cellpose + RF",1.86668,1.86668
+"Silica_serie_010_t_17",10,"Silica",5,5.92417,"Cellpose + RF",0.92417,0.92417
+"Silica_serie_010_t_22",10,"Silica",2,2.2955,"Cellpose + RF",0.2955,0.2955
+"Silica_serie_010_t_23",10,"Silica",2,2.63598,"Cellpose + RF",0.63598,0.63598
+"Silica_serie_025_t_01",25,"Silica",1,15.9122,"Cellpose + RF",14.9122,14.9122
+"Silica_serie_025_t_04",25,"Silica",1,4.94173,"Cellpose + RF",3.94173,3.94173
+"Silica_serie_025_t_07",25,"Silica",2,0.903183,"Cellpose + RF",-1.096817,1.096817
+"Silica_serie_025_t_09",25,"Silica",4,5.39822,"Cellpose + RF",1.39822,1.39822
+"Silica_serie_025_t_14",25,"Silica",3,3.12932,"Cellpose + RF",0.12932,0.12932
+"Silica_serie_025_t_17",25,"Silica",3,1.69056,"Cellpose + RF",-1.30944,1.30944
+"Silica_serie_025_t_22",25,"Silica",0,0.650045,"Cellpose + RF",0.650045,0.650045
+"Silica_serie_025_t_23",25,"Silica",0,0.419406,"Cellpose + RF",0.419406,0.419406
+"Silica_serie_033_t_01",33,"Silica",14,15.866,"Cellpose + RF",1.866,1.866
+"Silica_serie_033_t_04",33,"Silica",45,40.1768,"Cellpose + RF",-4.8232,4.8232
+"Silica_serie_033_t_07",33,"Silica",42,36.4373,"Cellpose + RF",-5.5627,5.5627
+"Silica_serie_033_t_11",33,"Silica",52,40.277,"Cellpose + RF",-11.723,11.723
+"Silica_serie_033_t_14",33,"Silica",43,31.0009,"Cellpose + RF",-11.9991,11.9991
+"Silica_serie_033_t_17",33,"Silica",47,33.6046,"Cellpose + RF",-13.3954,13.3954
+"Silica_serie_033_t_20",33,"Silica",48,36.4119,"Cellpose + RF",-11.5881,11.5881
+"Silica_serie_033_t_23",33,"Silica",41,28.2605,"Cellpose + RF",-12.7395,12.7395
+"Silica_serie_042_t_01",42,"Silica",3,26.9214,"Cellpose + RF",23.9214,23.9214
+"Silica_serie_042_t_04",42,"Silica",12,10.0036,"Cellpose + RF",-1.9964,1.9964
+"Silica_serie_042_t_08",42,"Silica",15,18.7262,"Cellpose + RF",3.7262,3.7262
+"Silica_serie_042_t_12",42,"Silica",25,28.5122,"Cellpose + RF",3.5122,3.5122
+"Silica_serie_042_t_14",42,"Silica",25,23.2923,"Cellpose + RF",-1.7077,1.7077
+"Silica_serie_042_t_17",42,"Silica",23,24.4901,"Cellpose + RF",1.4901,1.4901
+"Silica_serie_042_t_20",42,"Silica",20,18.1345,"Cellpose + RF",-1.8655,1.8655
+"Silica_serie_042_t_23",42,"Silica",20,17.9469,"Cellpose + RF",-2.0531,2.0531
+"Silica_serie_048_t_01",48,"Silica",6,15.0146,"Cellpose + RF",9.0146,9.0146
+"Silica_serie_048_t_05",48,"Silica",23,24.3447,"Cellpose + RF",1.3447,1.3447
+"Silica_serie_048_t_09",48,"Silica",32,26.9984,"Cellpose + RF",-5.0016,5.0016
+"Silica_serie_048_t_12",48,"Silica",32,25.4714,"Cellpose + RF",-6.5286,6.5286
+"Silica_serie_048_t_16",48,"Silica",28,30.2666,"Cellpose + RF",2.2666,2.2666
+"Silica_serie_048_t_19",48,"Silica",28,31.1387,"Cellpose + RF",3.1387,3.1387
+"Silica_serie_048_t_23",48,"Silica",25,28.583,"Cellpose + RF",3.583,3.583
+"Silica_serie_050_t_01",50,"Silica",6,0,"Cellpose + RF",-6,6
+"Silica_serie_050_t_05",50,"Silica",24,20.7214,"Cellpose + RF",-3.2786,3.2786
+"Silica_serie_050_t_07",50,"Silica",21,28.396,"Cellpose + RF",7.396,7.396
+"Silica_serie_050_t_10",50,"Silica",19,23.6221,"Cellpose + RF",4.6221,4.6221
+"Silica_serie_050_t_14",50,"Silica",17,19.0832,"Cellpose + RF",2.0832,2.0832
+"Silica_serie_050_t_17",50,"Silica",17,19.0539,"Cellpose + RF",2.0539,2.0539
+"Silica_serie_050_t_20",50,"Silica",19,17.4823,"Cellpose + RF",-1.5177,1.5177
+"Silica_serie_050_t_23",50,"Silica",20,18.9547,"Cellpose + RF",-1.0453,1.0453
+"Silica_serie_056_t_01",56,"Silica",6,24.1073,"Cellpose + RF",18.1073,18.1073
+"Silica_serie_056_t_04",56,"Silica",21,23.1746,"Cellpose + RF",2.1746,2.1746
+"Silica_serie_056_t_07",56,"Silica",22,31.4734,"Cellpose + RF",9.4734,9.4734
+"Silica_serie_056_t_10",56,"Silica",26,28.7446,"Cellpose + RF",2.7446,2.7446
+"Silica_serie_056_t_13",56,"Silica",30,28.6835,"Cellpose + RF",-1.3165,1.3165
+"Silica_serie_056_t_17",56,"Silica",22,24.176,"Cellpose + RF",2.176,2.176
+"Silica_serie_056_t_20",56,"Silica",24,24.2441,"Cellpose + RF",0.2441,0.2441
+"Silica_serie_056_t_23",56,"Silica",25,25.8324,"Cellpose + RF",0.8324,0.8324
+"Silica_serie_058_t_01",58,"Silica",4,18.2721,"Cellpose + RF",14.2721,14.2721
+"Silica_serie_058_t_04",58,"Silica",20,22.752,"Cellpose + RF",2.752,2.752
+"Silica_serie_058_t_08",58,"Silica",27,20.8441,"Cellpose + RF",-6.1559,6.1559
+"Silica_serie_058_t_10",58,"Silica",20,21.4514,"Cellpose + RF",1.4514,1.4514
+"Silica_serie_058_t_14",58,"Silica",21,21.5068,"Cellpose + RF",0.506799999999998,0.506799999999998
+"Silica_serie_058_t_17",58,"Silica",22,24.1913,"Cellpose + RF",2.1913,2.1913
+"Silica_serie_058_t_20",58,"Silica",21,21.2606,"Cellpose + RF",0.2606,0.2606
+"Silica_serie_058_t_23",58,"Silica",18,18.2012,"Cellpose + RF",0.2012,0.2012
+"PET_serie_066_t_01",66,"PET",4,5.8613625,"Frozen CNN",1.8613625,1.8613625
+"PET_serie_066_t_06",66,"PET",14,15.103949,"Frozen CNN",1.103949,1.103949
+"PET_serie_066_t_10",66,"PET",11,12.126935,"Frozen CNN",1.126935,1.126935
+"PET_serie_066_t_14",66,"PET",6,8.183912,"Frozen CNN",2.183912,2.183912
+"PET_serie_066_t_18",66,"PET",1,1.8913898,"Frozen CNN",0.8913898,0.8913898
+"PET_serie_066_t_23",66,"PET",2,1.2720842,"Frozen CNN",-0.7279158,0.7279158
+"PET_serie_072_t_01",72,"PET",7,8.424258,"Frozen CNN",1.424258,1.424258
+"PET_serie_072_t_05",72,"PET",22,20.64275,"Frozen CNN",-1.35725,1.35725
+"PET_serie_072_t_08",72,"PET",41,43.023003,"Frozen CNN",2.023003,2.023003
+"PET_serie_072_t_12",72,"PET",58,62.72735,"Frozen CNN",4.72735,4.72735
+"PET_serie_072_t_16",72,"PET",55,59.46414,"Frozen CNN",4.46414,4.46414
+"PET_serie_072_t_22",72,"PET",85,71.55789,"Frozen CNN",-13.44211,13.44211
+"PET_serie_072_t_23",72,"PET",81,65.343506,"Frozen CNN",-15.656494,15.656494
+"PET_serie_077_t_01",77,"PET",7,4.791011,"Frozen CNN",-2.208989,2.208989
+"PET_serie_077_t_04",77,"PET",17,15.834728,"Frozen CNN",-1.165272,1.165272
+"PET_serie_077_t_10",77,"PET",9,8.718657,"Frozen CNN",-0.281343,0.281343
+"PET_serie_077_t_14",77,"PET",10,11.376886,"Frozen CNN",1.376886,1.376886
+"PET_serie_077_t_22",77,"PET",2,3.4636126,"Frozen CNN",1.4636126,1.4636126
+"PET_serie_077_t_23",77,"PET",2,1.311019,"Frozen CNN",-0.688981,0.688981
+"PET_serie_080_t_01",80,"PET",3,3.3169298,"Frozen CNN",0.3169298,0.3169298
+"PET_serie_080_t_05",80,"PET",13,13.023272,"Frozen CNN",0.0232720000000004,0.0232720000000004
+"PET_serie_080_t_11",80,"PET",24,25.656654,"Frozen CNN",1.656654,1.656654
+"PET_serie_080_t_14",80,"PET",18,19.789986,"Frozen CNN",1.789986,1.789986
+"PET_serie_080_t_19",80,"PET",10,9.191975,"Frozen CNN",-0.808025000000001,0.808025000000001
+"PET_serie_080_t_23",80,"PET",5,5.3744874,"Frozen CNN",0.3744874,0.3744874
+"PET_serie_082_t_01",82,"PET",3,6.3432207,"Frozen CNN",3.3432207,3.3432207
+"PET_serie_082_t_05",82,"PET",13,13.972092,"Frozen CNN",0.972092,0.972092
+"PET_serie_082_t_09",82,"PET",18,20.375854,"Frozen CNN",2.375854,2.375854
+"PET_serie_082_t_12",82,"PET",8,12.331433,"Frozen CNN",4.331433,4.331433
+"PET_serie_082_t_16",82,"PET",8,11.343444,"Frozen CNN",3.343444,3.343444
+"PET_serie_082_t_19",82,"PET",3,5.488336,"Frozen CNN",2.488336,2.488336
+"PET_serie_082_t_23",82,"PET",0,1.7489939,"Frozen CNN",1.7489939,1.7489939
+"PET_serie_098_t_01",98,"PET",2,0.8286238,"Frozen CNN",-1.1713762,1.1713762
+"PET_serie_098_t_06",98,"PET",8,6.8774586,"Frozen CNN",-1.1225414,1.1225414
+"PET_serie_098_t_10",98,"PET",5,5.5410466,"Frozen CNN",0.5410466,0.5410466
+"PET_serie_098_t_14",98,"PET",6,6.410784,"Frozen CNN",0.410784,0.410784
+"PET_serie_098_t_21",98,"PET",0,0,"Frozen CNN",0,0
+"PET_serie_098_t_23",98,"PET",0,0,"Frozen CNN",0,0
+"PET_serie_102_t_01",102,"PET",1,1.7902241,"Frozen CNN",0.7902241,0.7902241
+"PET_serie_102_t_05",102,"PET",3,4.1726923,"Frozen CNN",1.1726923,1.1726923
+"PET_serie_102_t_08",102,"PET",1,3.2481585,"Frozen CNN",2.2481585,2.2481585
+"PET_serie_102_t_12",102,"PET",2,2.6437483,"Frozen CNN",0.6437483,0.6437483
+"PET_serie_102_t_16",102,"PET",3,3.7547941,"Frozen CNN",0.7547941,0.7547941
+"PET_serie_102_t_20",102,"PET",0,1.9676085,"Frozen CNN",1.9676085,1.9676085
+"PET_serie_102_t_23",102,"PET",0,2.5664482,"Frozen CNN",2.5664482,2.5664482
+"PET_serie_110_t_01",110,"PET",4,1.8471346,"Frozen CNN",-2.1528654,2.1528654
+"PET_serie_110_t_04",110,"PET",8,6.945995,"Frozen CNN",-1.054005,1.054005
+"PET_serie_110_t_08",110,"PET",4,6.805836,"Frozen CNN",2.805836,2.805836
+"PET_serie_110_t_12",110,"PET",5,5.3370447,"Frozen CNN",0.3370447,0.3370447
+"PET_serie_110_t_16",110,"PET",4,2.9773455,"Frozen CNN",-1.0226545,1.0226545
+"PET_serie_110_t_19",110,"PET",4,3.2495346,"Frozen CNN",-0.7504654,0.7504654
+"PET_serie_110_t_23",110,"PET",0,1.9694061,"Frozen CNN",1.9694061,1.9694061
+"PET_serie_112_t_01",112,"PET",4,5.1840773,"Frozen CNN",1.1840773,1.1840773
+"PET_serie_112_t_03",112,"PET",14,11.868558,"Frozen CNN",-2.131442,2.131442
+"PET_serie_112_t_10",112,"PET",9,8.410189,"Frozen CNN",-0.589810999999999,0.589810999999999
+"PET_serie_112_t_14",112,"PET",11,10.11108,"Frozen CNN",-0.888920000000001,0.888920000000001
+"PET_serie_112_t_22",112,"PET",0,0.6221943,"Frozen CNN",0.6221943,0.6221943
+"PET_serie_112_t_23",112,"PET",0,0.61600685,"Frozen CNN",0.61600685,0.61600685
+"PET_serie_121_t_01",121,"PET",7,8.610457,"Frozen CNN",1.610457,1.610457
+"PET_serie_121_t_02",121,"PET",11,11.675201,"Frozen CNN",0.675200999999999,0.675200999999999
+"PET_serie_121_t_08",121,"PET",7,7.3991537,"Frozen CNN",0.3991537,0.3991537
+"PET_serie_121_t_12",121,"PET",8,8.480573,"Frozen CNN",0.480573,0.480573
+"PET_serie_121_t_16",121,"PET",8,7.051026,"Frozen CNN",-0.948974,0.948974
+"PET_serie_121_t_19",121,"PET",4,3.1034575,"Frozen CNN",-0.8965425,0.8965425
+"PET_serie_121_t_23",121,"PET",2,3.1295338,"Frozen CNN",1.1295338,1.1295338
+"PET_serie_126_t_01",126,"PET",4,3.9940205,"Frozen CNN",-0.00597950000000003,0.00597950000000003
+"PET_serie_126_t_07",126,"PET",17,14.059571,"Frozen CNN",-2.940429,2.940429
+"PET_serie_126_t_10",126,"PET",8,6.9335804,"Frozen CNN",-1.0664196,1.0664196
+"PET_serie_126_t_14",126,"PET",6,5.4479804,"Frozen CNN",-0.5520196,0.5520196
+"PET_serie_126_t_22",126,"PET",0,0.821846,"Frozen CNN",0.821846,0.821846
+"PET_serie_126_t_23",126,"PET",0,0.29293823,"Frozen CNN",0.29293823,0.29293823
+"PET_serie_137_t_01",137,"PET",6,8.912495,"Frozen CNN",2.912495,2.912495
+"PET_serie_137_t_03",137,"PET",12,11.010966,"Frozen CNN",-0.989034,0.989034
+"PET_serie_137_t_10",137,"PET",6,5.789462,"Frozen CNN",-0.210538,0.210538
+"PET_serie_137_t_14",137,"PET",9,8.47918,"Frozen CNN",-0.520820000000001,0.520820000000001
+"PET_serie_137_t_21",137,"PET",0,3.22085,"Frozen CNN",3.22085,3.22085
+"PET_serie_137_t_23",137,"PET",0,4.290081,"Frozen CNN",4.290081,4.290081
+"Silica_serie_002_t_01",2,"Silica",9,12.068066,"Frozen CNN",3.068066,3.068066
+"Silica_serie_002_t_04",2,"Silica",29,25.95331,"Frozen CNN",-3.04669,3.04669
+"Silica_serie_002_t_07",2,"Silica",36,31.279839,"Frozen CNN",-4.720161,4.720161
+"Silica_serie_002_t_10",2,"Silica",27,30.906616,"Frozen CNN",3.906616,3.906616
+"Silica_serie_002_t_14",2,"Silica",31,32.15897,"Frozen CNN",1.15897,1.15897
+"Silica_serie_002_t_17",2,"Silica",26,29.11187,"Frozen CNN",3.11187,3.11187
+"Silica_serie_002_t_20",2,"Silica",24,25.672287,"Frozen CNN",1.672287,1.672287
+"Silica_serie_002_t_23",2,"Silica",17,17.204845,"Frozen CNN",0.204844999999999,0.204844999999999
+"Silica_serie_009_t_01",9,"Silica",1,0,"Frozen CNN",-1,1
+"Silica_serie_009_t_04",9,"Silica",3,2.4768095,"Frozen CNN",-0.5231905,0.5231905
+"Silica_serie_009_t_07",9,"Silica",7,5.362826,"Frozen CNN",-1.637174,1.637174
+"Silica_serie_009_t_10",9,"Silica",6,7.0956554,"Frozen CNN",1.0956554,1.0956554
+"Silica_serie_009_t_14",9,"Silica",4,3.851944,"Frozen CNN",-0.148056,0.148056
+"Silica_serie_009_t_17",9,"Silica",5,3.6098118,"Frozen CNN",-1.3901882,1.3901882
+"Silica_serie_009_t_20",9,"Silica",5,3.242715,"Frozen CNN",-1.757285,1.757285
+"Silica_serie_009_t_23",9,"Silica",0,0.6836901,"Frozen CNN",0.6836901,0.6836901
+"Silica_serie_010_t_01",10,"Silica",3,0,"Frozen CNN",-3,3
+"Silica_serie_010_t_04",10,"Silica",4,2.5489511,"Frozen CNN",-1.4510489,1.4510489
+"Silica_serie_010_t_07",10,"Silica",4,4.91969,"Frozen CNN",0.91969,0.91969
+"Silica_serie_010_t_09",10,"Silica",8,6.6210074,"Frozen CNN",-1.3789926,1.3789926
+"Silica_serie_010_t_14",10,"Silica",6,6.6751537,"Frozen CNN",0.6751537,0.6751537
+"Silica_serie_010_t_17",10,"Silica",5,6.1237273,"Frozen CNN",1.1237273,1.1237273
+"Silica_serie_010_t_22",10,"Silica",2,2.3550158,"Frozen CNN",0.3550158,0.3550158
+"Silica_serie_010_t_23",10,"Silica",2,1.8368864,"Frozen CNN",-0.1631136,0.1631136
+"Silica_serie_025_t_01",25,"Silica",1,0.64150333,"Frozen CNN",-0.35849667,0.35849667
+"Silica_serie_025_t_04",25,"Silica",1,3.0510836,"Frozen CNN",2.0510836,2.0510836
+"Silica_serie_025_t_07",25,"Silica",2,4.3556013,"Frozen CNN",2.3556013,2.3556013
+"Silica_serie_025_t_09",25,"Silica",4,4.2555895,"Frozen CNN",0.2555895,0.2555895
+"Silica_serie_025_t_14",25,"Silica",3,3.81186,"Frozen CNN",0.81186,0.81186
+"Silica_serie_025_t_17",25,"Silica",3,1.6003389,"Frozen CNN",-1.3996611,1.3996611
+"Silica_serie_025_t_22",25,"Silica",0,0,"Frozen CNN",0,0
+"Silica_serie_025_t_23",25,"Silica",0,0,"Frozen CNN",0,0
+"Silica_serie_033_t_01",33,"Silica",14,17.970224,"Frozen CNN",3.970224,3.970224
+"Silica_serie_033_t_04",33,"Silica",45,45.09141,"Frozen CNN",0.0914100000000033,0.0914100000000033
+"Silica_serie_033_t_07",33,"Silica",42,49.869064,"Frozen CNN",7.869064,7.869064
+"Silica_serie_033_t_11",33,"Silica",52,47.13134,"Frozen CNN",-4.86866,4.86866
+"Silica_serie_033_t_14",33,"Silica",43,41.20852,"Frozen CNN",-1.79148,1.79148
+"Silica_serie_033_t_17",33,"Silica",47,41.640568,"Frozen CNN",-5.359432,5.359432
+"Silica_serie_033_t_20",33,"Silica",48,45.316563,"Frozen CNN",-2.683437,2.683437
+"Silica_serie_033_t_23",33,"Silica",41,38.764305,"Frozen CNN",-2.235695,2.235695
+"Silica_serie_042_t_01",42,"Silica",3,3.2074614,"Frozen CNN",0.2074614,0.2074614
+"Silica_serie_042_t_04",42,"Silica",12,7.1685953,"Frozen CNN",-4.8314047,4.8314047
+"Silica_serie_042_t_08",42,"Silica",15,17.460682,"Frozen CNN",2.460682,2.460682
+"Silica_serie_042_t_12",42,"Silica",25,28.055843,"Frozen CNN",3.055843,3.055843
+"Silica_serie_042_t_14",42,"Silica",25,27.260628,"Frozen CNN",2.260628,2.260628
+"Silica_serie_042_t_17",42,"Silica",23,25.914948,"Frozen CNN",2.914948,2.914948
+"Silica_serie_042_t_20",42,"Silica",20,18.331924,"Frozen CNN",-1.668076,1.668076
+"Silica_serie_042_t_23",42,"Silica",20,18.531755,"Frozen CNN",-1.468245,1.468245
+"Silica_serie_048_t_01",48,"Silica",6,10.261763,"Frozen CNN",4.261763,4.261763
+"Silica_serie_048_t_05",48,"Silica",23,27.762547,"Frozen CNN",4.762547,4.762547
+"Silica_serie_048_t_09",48,"Silica",32,27.020294,"Frozen CNN",-4.979706,4.979706
+"Silica_serie_048_t_12",48,"Silica",32,31.708035,"Frozen CNN",-0.291965000000001,0.291965000000001
+"Silica_serie_048_t_16",48,"Silica",28,30.426792,"Frozen CNN",2.426792,2.426792
+"Silica_serie_048_t_19",48,"Silica",28,32.793755,"Frozen CNN",4.793755,4.793755
+"Silica_serie_048_t_23",48,"Silica",25,24.094116,"Frozen CNN",-0.905884,0.905884
+"Silica_serie_050_t_01",50,"Silica",6,6.8242693,"Frozen CNN",0.8242693,0.8242693
+"Silica_serie_050_t_05",50,"Silica",24,21.824072,"Frozen CNN",-2.175928,2.175928
+"Silica_serie_050_t_07",50,"Silica",21,24.582388,"Frozen CNN",3.582388,3.582388
+"Silica_serie_050_t_10",50,"Silica",19,21.972218,"Frozen CNN",2.972218,2.972218
+"Silica_serie_050_t_14",50,"Silica",17,18.01783,"Frozen CNN",1.01783,1.01783
+"Silica_serie_050_t_17",50,"Silica",17,19.905846,"Frozen CNN",2.905846,2.905846
+"Silica_serie_050_t_20",50,"Silica",19,20.216057,"Frozen CNN",1.216057,1.216057
+"Silica_serie_050_t_23",50,"Silica",20,19.661085,"Frozen CNN",-0.338915,0.338915
+"Silica_serie_056_t_01",56,"Silica",6,12.967057,"Frozen CNN",6.967057,6.967057
+"Silica_serie_056_t_04",56,"Silica",21,19.100147,"Frozen CNN",-1.899853,1.899853
+"Silica_serie_056_t_07",56,"Silica",22,26.153934,"Frozen CNN",4.153934,4.153934
+"Silica_serie_056_t_10",56,"Silica",26,23.061504,"Frozen CNN",-2.938496,2.938496
+"Silica_serie_056_t_13",56,"Silica",30,27.422794,"Frozen CNN",-2.577206,2.577206
+"Silica_serie_056_t_17",56,"Silica",22,21.519217,"Frozen CNN",-0.480782999999999,0.480782999999999
+"Silica_serie_056_t_20",56,"Silica",24,24.969475,"Frozen CNN",0.969474999999999,0.969474999999999
+"Silica_serie_056_t_23",56,"Silica",25,23.502499,"Frozen CNN",-1.497501,1.497501
+"Silica_serie_058_t_01",58,"Silica",4,5.0934916,"Frozen CNN",1.0934916,1.0934916
+"Silica_serie_058_t_04",58,"Silica",20,15.392027,"Frozen CNN",-4.607973,4.607973
+"Silica_serie_058_t_08",58,"Silica",27,22.501057,"Frozen CNN",-4.498943,4.498943
+"Silica_serie_058_t_10",58,"Silica",20,20.27401,"Frozen CNN",0.274010000000001,0.274010000000001
+"Silica_serie_058_t_14",58,"Silica",21,20.066364,"Frozen CNN",-0.933636,0.933636
+"Silica_serie_058_t_17",58,"Silica",22,21.969673,"Frozen CNN",-0.0303269999999998,0.0303269999999998
+"Silica_serie_058_t_20",58,"Silica",21,18.189844,"Frozen CNN",-2.810156,2.810156
+"Silica_serie_058_t_23",58,"Silica",18,16.443937,"Frozen CNN",-1.556063,1.556063
+"PET_serie_066_t_01",66,"PET",4,6.1084023,"Frozen CNN + SD",2.1084023,2.1084023
+"PET_serie_066_t_06",66,"PET",14,14.938503,"Frozen CNN + SD",0.938503000000001,0.938503000000001
+"PET_serie_066_t_10",66,"PET",11,13.292285,"Frozen CNN + SD",2.292285,2.292285
+"PET_serie_066_t_14",66,"PET",6,7.9218917,"Frozen CNN + SD",1.9218917,1.9218917
+"PET_serie_066_t_18",66,"PET",1,1.835577,"Frozen CNN + SD",0.835577,0.835577
+"PET_serie_066_t_23",66,"PET",2,3.033987,"Frozen CNN + SD",1.033987,1.033987
+"PET_serie_072_t_01",72,"PET",7,8.381679,"Frozen CNN + SD",1.381679,1.381679
+"PET_serie_072_t_05",72,"PET",22,20.155542,"Frozen CNN + SD",-1.844458,1.844458
+"PET_serie_072_t_08",72,"PET",41,38.93309,"Frozen CNN + SD",-2.06691,2.06691
+"PET_serie_072_t_12",72,"PET",58,55.609215,"Frozen CNN + SD",-2.390785,2.390785
+"PET_serie_072_t_16",72,"PET",55,55.250412,"Frozen CNN + SD",0.250411999999997,0.250411999999997
+"PET_serie_072_t_22",72,"PET",85,59.247612,"Frozen CNN + SD",-25.752388,25.752388
+"PET_serie_072_t_23",72,"PET",81,55.156788,"Frozen CNN + SD",-25.843212,25.843212
+"PET_serie_077_t_01",77,"PET",7,4.985691,"Frozen CNN + SD",-2.014309,2.014309
+"PET_serie_077_t_04",77,"PET",17,13.719679,"Frozen CNN + SD",-3.280321,3.280321
+"PET_serie_077_t_10",77,"PET",9,10.543726,"Frozen CNN + SD",1.543726,1.543726
+"PET_serie_077_t_14",77,"PET",10,11.273872,"Frozen CNN + SD",1.273872,1.273872
+"PET_serie_077_t_22",77,"PET",2,4.154318,"Frozen CNN + SD",2.154318,2.154318
+"PET_serie_077_t_23",77,"PET",2,3.6967382,"Frozen CNN + SD",1.6967382,1.6967382
+"PET_serie_080_t_01",80,"PET",3,2.4196186,"Frozen CNN + SD",-0.5803814,0.5803814
+"PET_serie_080_t_05",80,"PET",13,13.003413,"Frozen CNN + SD",0.00341300000000011,0.00341300000000011
+"PET_serie_080_t_11",80,"PET",24,25.916267,"Frozen CNN + SD",1.916267,1.916267
+"PET_serie_080_t_14",80,"PET",18,19.443134,"Frozen CNN + SD",1.443134,1.443134
+"PET_serie_080_t_19",80,"PET",10,9.795376,"Frozen CNN + SD",-0.204624000000001,0.204624000000001
+"PET_serie_080_t_23",80,"PET",5,6.5155706,"Frozen CNN + SD",1.5155706,1.5155706
+"PET_serie_082_t_01",82,"PET",3,6.461208,"Frozen CNN + SD",3.461208,3.461208
+"PET_serie_082_t_05",82,"PET",13,14.316652,"Frozen CNN + SD",1.316652,1.316652
+"PET_serie_082_t_09",82,"PET",18,20.947607,"Frozen CNN + SD",2.947607,2.947607
+"PET_serie_082_t_12",82,"PET",8,11.501259,"Frozen CNN + SD",3.501259,3.501259
+"PET_serie_082_t_16",82,"PET",8,10.829228,"Frozen CNN + SD",2.829228,2.829228
+"PET_serie_082_t_19",82,"PET",3,5.517013,"Frozen CNN + SD",2.517013,2.517013
+"PET_serie_082_t_23",82,"PET",0,3.0544357,"Frozen CNN + SD",3.0544357,3.0544357
+"PET_serie_098_t_01",98,"PET",2,2.2824154,"Frozen CNN + SD",0.2824154,0.2824154
+"PET_serie_098_t_06",98,"PET",8,8.038235,"Frozen CNN + SD",0.0382350000000002,0.0382350000000002
+"PET_serie_098_t_10",98,"PET",5,3.9649353,"Frozen CNN + SD",-1.0350647,1.0350647
+"PET_serie_098_t_14",98,"PET",6,7.246788,"Frozen CNN + SD",1.246788,1.246788
+"PET_serie_098_t_21",98,"PET",0,1.4419441,"Frozen CNN + SD",1.4419441,1.4419441
+"PET_serie_098_t_23",98,"PET",0,0.73664665,"Frozen CNN + SD",0.73664665,0.73664665
+"PET_serie_102_t_01",102,"PET",1,1.1126175,"Frozen CNN + SD",0.1126175,0.1126175
+"PET_serie_102_t_05",102,"PET",3,3.1375027,"Frozen CNN + SD",0.1375027,0.1375027
+"PET_serie_102_t_08",102,"PET",1,1.3498554,"Frozen CNN + SD",0.3498554,0.3498554
+"PET_serie_102_t_12",102,"PET",2,2.1645546,"Frozen CNN + SD",0.1645546,0.1645546
+"PET_serie_102_t_16",102,"PET",3,2.3611603,"Frozen CNN + SD",-0.6388397,0.6388397
+"PET_serie_102_t_20",102,"PET",0,0,"Frozen CNN + SD",0,0
+"PET_serie_102_t_23",102,"PET",0,1.1592007,"Frozen CNN + SD",1.1592007,1.1592007
+"PET_serie_110_t_01",110,"PET",4,3.1432705,"Frozen CNN + SD",-0.8567295,0.8567295
+"PET_serie_110_t_04",110,"PET",8,7.0884643,"Frozen CNN + SD",-0.9115357,0.9115357
+"PET_serie_110_t_08",110,"PET",4,5.919305,"Frozen CNN + SD",1.919305,1.919305
+"PET_serie_110_t_12",110,"PET",5,5.401737,"Frozen CNN + SD",0.401737,0.401737
+"PET_serie_110_t_16",110,"PET",4,3.5090485,"Frozen CNN + SD",-0.4909515,0.4909515
+"PET_serie_110_t_19",110,"PET",4,3.9954767,"Frozen CNN + SD",-0.00452329999999979,0.00452329999999979
+"PET_serie_110_t_23",110,"PET",0,1.4385872,"Frozen CNN + SD",1.4385872,1.4385872
+"PET_serie_112_t_01",112,"PET",4,6.0505924,"Frozen CNN + SD",2.0505924,2.0505924
+"PET_serie_112_t_03",112,"PET",14,12.986721,"Frozen CNN + SD",-1.013279,1.013279
+"PET_serie_112_t_10",112,"PET",9,10.152288,"Frozen CNN + SD",1.152288,1.152288
+"PET_serie_112_t_14",112,"PET",11,10.468824,"Frozen CNN + SD",-0.531176,0.531176
+"PET_serie_112_t_22",112,"PET",0,1.9628105,"Frozen CNN + SD",1.9628105,1.9628105
+"PET_serie_112_t_23",112,"PET",0,1.5718002,"Frozen CNN + SD",1.5718002,1.5718002
+"PET_serie_121_t_01",121,"PET",7,9.177124,"Frozen CNN + SD",2.177124,2.177124
+"PET_serie_121_t_02",121,"PET",11,11.468308,"Frozen CNN + SD",0.468308,0.468308
+"PET_serie_121_t_08",121,"PET",7,6.98168,"Frozen CNN + SD",-0.0183200000000001,0.0183200000000001
+"PET_serie_121_t_12",121,"PET",8,8.170427,"Frozen CNN + SD",0.170427,0.170427
+"PET_serie_121_t_16",121,"PET",8,6.9101105,"Frozen CNN + SD",-1.0898895,1.0898895
+"PET_serie_121_t_19",121,"PET",4,2.087265,"Frozen CNN + SD",-1.912735,1.912735
+"PET_serie_121_t_23",121,"PET",2,2.734087,"Frozen CNN + SD",0.734087,0.734087
+"PET_serie_126_t_01",126,"PET",4,5.9762845,"Frozen CNN + SD",1.9762845,1.9762845
+"PET_serie_126_t_07",126,"PET",17,14.84455,"Frozen CNN + SD",-2.15545,2.15545
+"PET_serie_126_t_10",126,"PET",8,6.622652,"Frozen CNN + SD",-1.377348,1.377348
+"PET_serie_126_t_14",126,"PET",6,5.2923446,"Frozen CNN + SD",-0.7076554,0.7076554
+"PET_serie_126_t_22",126,"PET",0,1.7104912,"Frozen CNN + SD",1.7104912,1.7104912
+"PET_serie_126_t_23",126,"PET",0,2.1837626,"Frozen CNN + SD",2.1837626,2.1837626
+"PET_serie_137_t_01",137,"PET",6,9.305199,"Frozen CNN + SD",3.305199,3.305199
+"PET_serie_137_t_03",137,"PET",12,10.995716,"Frozen CNN + SD",-1.004284,1.004284
+"PET_serie_137_t_10",137,"PET",6,5.6934133,"Frozen CNN + SD",-0.3065867,0.3065867
+"PET_serie_137_t_14",137,"PET",9,9.086564,"Frozen CNN + SD",0.0865639999999992,0.0865639999999992
+"PET_serie_137_t_21",137,"PET",0,3.2817087,"Frozen CNN + SD",3.2817087,3.2817087
+"PET_serie_137_t_23",137,"PET",0,3.6817818,"Frozen CNN + SD",3.6817818,3.6817818
+"Silica_serie_002_t_01",2,"Silica",9,13.3707905,"Frozen CNN + SD",4.3707905,4.3707905
+"Silica_serie_002_t_04",2,"Silica",29,26.049791,"Frozen CNN + SD",-2.950209,2.950209
+"Silica_serie_002_t_07",2,"Silica",36,30.99857,"Frozen CNN + SD",-5.00143,5.00143
+"Silica_serie_002_t_10",2,"Silica",27,31.128698,"Frozen CNN + SD",4.128698,4.128698
+"Silica_serie_002_t_14",2,"Silica",31,30.982302,"Frozen CNN + SD",-0.0176979999999993,0.0176979999999993
+"Silica_serie_002_t_17",2,"Silica",26,28.067942,"Frozen CNN + SD",2.067942,2.067942
+"Silica_serie_002_t_20",2,"Silica",24,24.453018,"Frozen CNN + SD",0.453018,0.453018
+"Silica_serie_002_t_23",2,"Silica",17,16.238558,"Frozen CNN + SD",-0.761441999999999,0.761441999999999
+"Silica_serie_009_t_01",9,"Silica",1,1.5567493,"Frozen CNN + SD",0.5567493,0.5567493
+"Silica_serie_009_t_04",9,"Silica",3,3.0973692,"Frozen CNN + SD",0.0973692000000002,0.0973692000000002
+"Silica_serie_009_t_07",9,"Silica",7,6.4295273,"Frozen CNN + SD",-0.5704727,0.5704727
+"Silica_serie_009_t_10",9,"Silica",6,6.869499,"Frozen CNN + SD",0.869499,0.869499
+"Silica_serie_009_t_14",9,"Silica",4,4.968053,"Frozen CNN + SD",0.968053,0.968053
+"Silica_serie_009_t_17",9,"Silica",5,4.5873356,"Frozen CNN + SD",-0.4126644,0.4126644
+"Silica_serie_009_t_20",9,"Silica",5,3.8352232,"Frozen CNN + SD",-1.1647768,1.1647768
+"Silica_serie_009_t_23",9,"Silica",0,1.007885,"Frozen CNN + SD",1.007885,1.007885
+"Silica_serie_010_t_01",10,"Silica",3,2.6082973,"Frozen CNN + SD",-0.3917027,0.3917027
+"Silica_serie_010_t_04",10,"Silica",4,2.1412106,"Frozen CNN + SD",-1.8587894,1.8587894
+"Silica_serie_010_t_07",10,"Silica",4,4.3192787,"Frozen CNN + SD",0.3192787,0.3192787
+"Silica_serie_010_t_09",10,"Silica",8,6.1278877,"Frozen CNN + SD",-1.8721123,1.8721123
+"Silica_serie_010_t_14",10,"Silica",6,6.5322714,"Frozen CNN + SD",0.5322714,0.5322714
+"Silica_serie_010_t_17",10,"Silica",5,5.116848,"Frozen CNN + SD",0.116848,0.116848
+"Silica_serie_010_t_22",10,"Silica",2,0.84106255,"Frozen CNN + SD",-1.15893745,1.15893745
+"Silica_serie_010_t_23",10,"Silica",2,0.2253151,"Frozen CNN + SD",-1.7746849,1.7746849
+"Silica_serie_025_t_01",25,"Silica",1,1.2301283,"Frozen CNN + SD",0.2301283,0.2301283
+"Silica_serie_025_t_04",25,"Silica",1,2.3090467,"Frozen CNN + SD",1.3090467,1.3090467
+"Silica_serie_025_t_07",25,"Silica",2,2.8073664,"Frozen CNN + SD",0.8073664,0.8073664
+"Silica_serie_025_t_09",25,"Silica",4,3.4985237,"Frozen CNN + SD",-0.5014763,0.5014763
+"Silica_serie_025_t_14",25,"Silica",3,3.025775,"Frozen CNN + SD",0.0257749999999999,0.0257749999999999
+"Silica_serie_025_t_17",25,"Silica",3,1.5644035,"Frozen CNN + SD",-1.4355965,1.4355965
+"Silica_serie_025_t_22",25,"Silica",0,0,"Frozen CNN + SD",0,0
+"Silica_serie_025_t_23",25,"Silica",0,0,"Frozen CNN + SD",0,0
+"Silica_serie_033_t_01",33,"Silica",14,17.611917,"Frozen CNN + SD",3.611917,3.611917
+"Silica_serie_033_t_04",33,"Silica",45,42.582733,"Frozen CNN + SD",-2.417267,2.417267
+"Silica_serie_033_t_07",33,"Silica",42,46.242813,"Frozen CNN + SD",4.242813,4.242813
+"Silica_serie_033_t_11",33,"Silica",52,46.37863,"Frozen CNN + SD",-5.62137,5.62137
+"Silica_serie_033_t_14",33,"Silica",43,41.090046,"Frozen CNN + SD",-1.909954,1.909954
+"Silica_serie_033_t_17",33,"Silica",47,41.81631,"Frozen CNN + SD",-5.18369,5.18369
+"Silica_serie_033_t_20",33,"Silica",48,42.510124,"Frozen CNN + SD",-5.489876,5.489876
+"Silica_serie_033_t_23",33,"Silica",41,34.484158,"Frozen CNN + SD",-6.515842,6.515842
+"Silica_serie_042_t_01",42,"Silica",3,3.6148758,"Frozen CNN + SD",0.6148758,0.6148758
+"Silica_serie_042_t_04",42,"Silica",12,6.6908712,"Frozen CNN + SD",-5.3091288,5.3091288
+"Silica_serie_042_t_08",42,"Silica",15,16.832554,"Frozen CNN + SD",1.832554,1.832554
+"Silica_serie_042_t_12",42,"Silica",25,26.200651,"Frozen CNN + SD",1.200651,1.200651
+"Silica_serie_042_t_14",42,"Silica",25,26.593262,"Frozen CNN + SD",1.593262,1.593262
+"Silica_serie_042_t_17",42,"Silica",23,25.164902,"Frozen CNN + SD",2.164902,2.164902
+"Silica_serie_042_t_20",42,"Silica",20,17.572592,"Frozen CNN + SD",-2.427408,2.427408
+"Silica_serie_042_t_23",42,"Silica",20,18.287497,"Frozen CNN + SD",-1.712503,1.712503
+"Silica_serie_048_t_01",48,"Silica",6,10.6895075,"Frozen CNN + SD",4.6895075,4.6895075
+"Silica_serie_048_t_05",48,"Silica",23,26.600159,"Frozen CNN + SD",3.600159,3.600159
+"Silica_serie_048_t_09",48,"Silica",32,27.640678,"Frozen CNN + SD",-4.359322,4.359322
+"Silica_serie_048_t_12",48,"Silica",32,32.511147,"Frozen CNN + SD",0.511147000000001,0.511147000000001
+"Silica_serie_048_t_16",48,"Silica",28,30.760273,"Frozen CNN + SD",2.760273,2.760273
+"Silica_serie_048_t_19",48,"Silica",28,33.91114,"Frozen CNN + SD",5.91114,5.91114
+"Silica_serie_048_t_23",48,"Silica",25,20.939802,"Frozen CNN + SD",-4.060198,4.060198
+"Silica_serie_050_t_01",50,"Silica",6,8.012629,"Frozen CNN + SD",2.012629,2.012629
+"Silica_serie_050_t_05",50,"Silica",24,20.661535,"Frozen CNN + SD",-3.338465,3.338465
+"Silica_serie_050_t_07",50,"Silica",21,24.401094,"Frozen CNN + SD",3.401094,3.401094
+"Silica_serie_050_t_10",50,"Silica",19,22.157625,"Frozen CNN + SD",3.157625,3.157625
+"Silica_serie_050_t_14",50,"Silica",17,18.42413,"Frozen CNN + SD",1.42413,1.42413
+"Silica_serie_050_t_17",50,"Silica",17,19.950123,"Frozen CNN + SD",2.950123,2.950123
+"Silica_serie_050_t_20",50,"Silica",19,19.087713,"Frozen CNN + SD",0.0877130000000008,0.0877130000000008
+"Silica_serie_050_t_23",50,"Silica",20,19.24588,"Frozen CNN + SD",-0.75412,0.75412
+"Silica_serie_056_t_01",56,"Silica",6,13.678494,"Frozen CNN + SD",7.678494,7.678494
+"Silica_serie_056_t_04",56,"Silica",21,18.182829,"Frozen CNN + SD",-2.817171,2.817171
+"Silica_serie_056_t_07",56,"Silica",22,24.512997,"Frozen CNN + SD",2.512997,2.512997
+"Silica_serie_056_t_10",56,"Silica",26,20.895613,"Frozen CNN + SD",-5.104387,5.104387
+"Silica_serie_056_t_13",56,"Silica",30,26.35888,"Frozen CNN + SD",-3.64112,3.64112
+"Silica_serie_056_t_17",56,"Silica",22,21.512314,"Frozen CNN + SD",-0.487686,0.487686
+"Silica_serie_056_t_20",56,"Silica",24,23.63696,"Frozen CNN + SD",-0.363040000000002,0.363040000000002
+"Silica_serie_056_t_23",56,"Silica",25,21.757431,"Frozen CNN + SD",-3.242569,3.242569
+"Silica_serie_058_t_01",58,"Silica",4,6.9608808,"Frozen CNN + SD",2.9608808,2.9608808
+"Silica_serie_058_t_04",58,"Silica",20,14.230816,"Frozen CNN + SD",-5.769184,5.769184
+"Silica_serie_058_t_08",58,"Silica",27,22.296816,"Frozen CNN + SD",-4.703184,4.703184
+"Silica_serie_058_t_10",58,"Silica",20,19.793343,"Frozen CNN + SD",-0.206657,0.206657
+"Silica_serie_058_t_14",58,"Silica",21,20.29855,"Frozen CNN + SD",-0.701450000000001,0.701450000000001
+"Silica_serie_058_t_17",58,"Silica",22,19.106804,"Frozen CNN + SD",-2.893196,2.893196
+"Silica_serie_058_t_20",58,"Silica",21,17.69689,"Frozen CNN + SD",-3.30311,3.30311
+"Silica_serie_058_t_23",58,"Silica",18,15.411873,"Frozen CNN + SD",-2.588127,2.588127
+"PET_serie_066_t_01",66,"PET",4,4.15625,"Fine-tuned CNN",0.15625,0.15625
+"PET_serie_066_t_06",66,"PET",14,13.421875,"Fine-tuned CNN",-0.578125,0.578125
+"PET_serie_066_t_10",66,"PET",11,11.0703125,"Fine-tuned CNN",0.0703125,0.0703125
+"PET_serie_066_t_14",66,"PET",6,6.5664062,"Fine-tuned CNN",0.5664062,0.5664062
+"PET_serie_066_t_18",66,"PET",1,0,"Fine-tuned CNN",-1,1
+"PET_serie_066_t_23",66,"PET",2,1.625,"Fine-tuned CNN",-0.375,0.375
+"PET_serie_072_t_01",72,"PET",7,7.3515625,"Fine-tuned CNN",0.3515625,0.3515625
+"PET_serie_072_t_05",72,"PET",22,20.75,"Fine-tuned CNN",-1.25,1.25
+"PET_serie_072_t_08",72,"PET",41,40.5,"Fine-tuned CNN",-0.5,0.5
+"PET_serie_072_t_12",72,"PET",58,56.0625,"Fine-tuned CNN",-1.9375,1.9375
+"PET_serie_072_t_16",72,"PET",55,58.21875,"Fine-tuned CNN",3.21875,3.21875
+"PET_serie_072_t_22",72,"PET",85,73.4375,"Fine-tuned CNN",-11.5625,11.5625
+"PET_serie_072_t_23",72,"PET",81,66.75,"Fine-tuned CNN",-14.25,14.25
+"PET_serie_077_t_01",77,"PET",7,6.2382812,"Fine-tuned CNN",-0.7617188,0.7617188
+"PET_serie_077_t_04",77,"PET",17,17.28125,"Fine-tuned CNN",0.28125,0.28125
+"PET_serie_077_t_10",77,"PET",9,9.4921875,"Fine-tuned CNN",0.4921875,0.4921875
+"PET_serie_077_t_14",77,"PET",10,9.8515625,"Fine-tuned CNN",-0.1484375,0.1484375
+"PET_serie_077_t_22",77,"PET",2,2.515625,"Fine-tuned CNN",0.515625,0.515625
+"PET_serie_077_t_23",77,"PET",2,1.65625,"Fine-tuned CNN",-0.34375,0.34375
+"PET_serie_080_t_01",80,"PET",3,2.6171875,"Fine-tuned CNN",-0.3828125,0.3828125
+"PET_serie_080_t_05",80,"PET",13,12.546875,"Fine-tuned CNN",-0.453125,0.453125
+"PET_serie_080_t_11",80,"PET",24,25.734375,"Fine-tuned CNN",1.734375,1.734375
+"PET_serie_080_t_14",80,"PET",18,18.8125,"Fine-tuned CNN",0.8125,0.8125
+"PET_serie_080_t_19",80,"PET",10,8.640625,"Fine-tuned CNN",-1.359375,1.359375
+"PET_serie_080_t_23",80,"PET",5,5.2617188,"Fine-tuned CNN",0.2617188,0.2617188
+"PET_serie_082_t_01",82,"PET",3,2.734375,"Fine-tuned CNN",-0.265625,0.265625
+"PET_serie_082_t_05",82,"PET",13,15.140625,"Fine-tuned CNN",2.140625,2.140625
+"PET_serie_082_t_09",82,"PET",18,19.40625,"Fine-tuned CNN",1.40625,1.40625
+"PET_serie_082_t_12",82,"PET",8,11.1875,"Fine-tuned CNN",3.1875,3.1875
+"PET_serie_082_t_16",82,"PET",8,8.921875,"Fine-tuned CNN",0.921875,0.921875
+"PET_serie_082_t_19",82,"PET",3,3.6328125,"Fine-tuned CNN",0.6328125,0.6328125
+"PET_serie_082_t_23",82,"PET",0,0.3828125,"Fine-tuned CNN",0.3828125,0.3828125
+"PET_serie_098_t_01",98,"PET",2,1.9609375,"Fine-tuned CNN",-0.0390625,0.0390625
+"PET_serie_098_t_06",98,"PET",8,8.1171875,"Fine-tuned CNN",0.1171875,0.1171875
+"PET_serie_098_t_10",98,"PET",5,6.5390625,"Fine-tuned CNN",1.5390625,1.5390625
+"PET_serie_098_t_14",98,"PET",6,6.375,"Fine-tuned CNN",0.375,0.375
+"PET_serie_098_t_21",98,"PET",0,0.1171875,"Fine-tuned CNN",0.1171875,0.1171875
+"PET_serie_098_t_23",98,"PET",0,0.546875,"Fine-tuned CNN",0.546875,0.546875
+"PET_serie_102_t_01",102,"PET",1,0.9921875,"Fine-tuned CNN",-0.0078125,0.0078125
+"PET_serie_102_t_05",102,"PET",3,3.1875,"Fine-tuned CNN",0.1875,0.1875
+"PET_serie_102_t_08",102,"PET",1,0.9296875,"Fine-tuned CNN",-0.0703125,0.0703125
+"PET_serie_102_t_12",102,"PET",2,1.4765625,"Fine-tuned CNN",-0.5234375,0.5234375
+"PET_serie_102_t_16",102,"PET",3,3.8046875,"Fine-tuned CNN",0.8046875,0.8046875
+"PET_serie_102_t_20",102,"PET",0,0.453125,"Fine-tuned CNN",0.453125,0.453125
+"PET_serie_102_t_23",102,"PET",0,0.71875,"Fine-tuned CNN",0.71875,0.71875
+"PET_serie_110_t_01",110,"PET",4,3.1796875,"Fine-tuned CNN",-0.8203125,0.8203125
+"PET_serie_110_t_04",110,"PET",8,7.4140625,"Fine-tuned CNN",-0.5859375,0.5859375
+"PET_serie_110_t_08",110,"PET",4,4.9296875,"Fine-tuned CNN",0.9296875,0.9296875
+"PET_serie_110_t_12",110,"PET",5,5.3789062,"Fine-tuned CNN",0.3789062,0.3789062
+"PET_serie_110_t_16",110,"PET",4,2.8203125,"Fine-tuned CNN",-1.1796875,1.1796875
+"PET_serie_110_t_19",110,"PET",4,2.9921875,"Fine-tuned CNN",-1.0078125,1.0078125
+"PET_serie_110_t_23",110,"PET",0,0.09375,"Fine-tuned CNN",0.09375,0.09375
+"PET_serie_112_t_01",112,"PET",4,3.6484375,"Fine-tuned CNN",-0.3515625,0.3515625
+"PET_serie_112_t_03",112,"PET",14,11.984375,"Fine-tuned CNN",-2.015625,2.015625
+"PET_serie_112_t_10",112,"PET",9,9.28125,"Fine-tuned CNN",0.28125,0.28125
+"PET_serie_112_t_14",112,"PET",11,11.9140625,"Fine-tuned CNN",0.9140625,0.9140625
+"PET_serie_112_t_22",112,"PET",0,1.3515625,"Fine-tuned CNN",1.3515625,1.3515625
+"PET_serie_112_t_23",112,"PET",0,0.96875,"Fine-tuned CNN",0.96875,0.96875
+"PET_serie_121_t_01",121,"PET",7,7.6679688,"Fine-tuned CNN",0.6679688,0.6679688
+"PET_serie_121_t_02",121,"PET",11,12.875,"Fine-tuned CNN",1.875,1.875
+"PET_serie_121_t_08",121,"PET",7,7.7109375,"Fine-tuned CNN",0.7109375,0.7109375
+"PET_serie_121_t_12",121,"PET",8,7.8671875,"Fine-tuned CNN",-0.1328125,0.1328125
+"PET_serie_121_t_16",121,"PET",8,7.3945312,"Fine-tuned CNN",-0.6054688,0.6054688
+"PET_serie_121_t_19",121,"PET",4,2.8359375,"Fine-tuned CNN",-1.1640625,1.1640625
+"PET_serie_121_t_23",121,"PET",2,1.859375,"Fine-tuned CNN",-0.140625,0.140625
+"PET_serie_126_t_01",126,"PET",4,4.71875,"Fine-tuned CNN",0.71875,0.71875
+"PET_serie_126_t_07",126,"PET",17,16.234375,"Fine-tuned CNN",-0.765625,0.765625
+"PET_serie_126_t_10",126,"PET",8,7.4570312,"Fine-tuned CNN",-0.5429688,0.5429688
+"PET_serie_126_t_14",126,"PET",6,6.9765625,"Fine-tuned CNN",0.9765625,0.9765625
+"PET_serie_126_t_22",126,"PET",0,0,"Fine-tuned CNN",0,0
+"PET_serie_126_t_23",126,"PET",0,0,"Fine-tuned CNN",0,0
+"PET_serie_137_t_01",137,"PET",6,6.3085938,"Fine-tuned CNN",0.3085938,0.3085938
+"PET_serie_137_t_03",137,"PET",12,11.7578125,"Fine-tuned CNN",-0.2421875,0.2421875
+"PET_serie_137_t_10",137,"PET",6,5.6171875,"Fine-tuned CNN",-0.3828125,0.3828125
+"PET_serie_137_t_14",137,"PET",9,9.15625,"Fine-tuned CNN",0.15625,0.15625
+"PET_serie_137_t_21",137,"PET",0,0.7265625,"Fine-tuned CNN",0.7265625,0.7265625
+"PET_serie_137_t_23",137,"PET",0,0.40625,"Fine-tuned CNN",0.40625,0.40625
+"Silica_serie_002_t_01",2,"Silica",9,9.3203125,"Fine-tuned CNN",0.3203125,0.3203125
+"Silica_serie_002_t_04",2,"Silica",29,24.078125,"Fine-tuned CNN",-4.921875,4.921875
+"Silica_serie_002_t_07",2,"Silica",36,31.96875,"Fine-tuned CNN",-4.03125,4.03125
+"Silica_serie_002_t_10",2,"Silica",27,29.875,"Fine-tuned CNN",2.875,2.875
+"Silica_serie_002_t_14",2,"Silica",31,29.8125,"Fine-tuned CNN",-1.1875,1.1875
+"Silica_serie_002_t_17",2,"Silica",26,26.3125,"Fine-tuned CNN",0.3125,0.3125
+"Silica_serie_002_t_20",2,"Silica",24,25.46875,"Fine-tuned CNN",1.46875,1.46875
+"Silica_serie_002_t_23",2,"Silica",17,16.78125,"Fine-tuned CNN",-0.21875,0.21875
+"Silica_serie_009_t_01",9,"Silica",1,1.0390625,"Fine-tuned CNN",0.0390625,0.0390625
+"Silica_serie_009_t_04",9,"Silica",3,3.3984375,"Fine-tuned CNN",0.3984375,0.3984375
+"Silica_serie_009_t_07",9,"Silica",7,7.140625,"Fine-tuned CNN",0.140625,0.140625
+"Silica_serie_009_t_10",9,"Silica",6,6.03125,"Fine-tuned CNN",0.03125,0.03125
+"Silica_serie_009_t_14",9,"Silica",4,4.1328125,"Fine-tuned CNN",0.1328125,0.1328125
+"Silica_serie_009_t_17",9,"Silica",5,4.8945312,"Fine-tuned CNN",-0.1054688,0.1054688
+"Silica_serie_009_t_20",9,"Silica",5,4.21875,"Fine-tuned CNN",-0.78125,0.78125
+"Silica_serie_009_t_23",9,"Silica",0,0.203125,"Fine-tuned CNN",0.203125,0.203125
+"Silica_serie_010_t_01",10,"Silica",3,2.2421875,"Fine-tuned CNN",-0.7578125,0.7578125
+"Silica_serie_010_t_04",10,"Silica",4,3.8046875,"Fine-tuned CNN",-0.1953125,0.1953125
+"Silica_serie_010_t_07",10,"Silica",4,4.984375,"Fine-tuned CNN",0.984375,0.984375
+"Silica_serie_010_t_09",10,"Silica",8,7.6132812,"Fine-tuned CNN",-0.3867188,0.3867188
+"Silica_serie_010_t_14",10,"Silica",6,6.640625,"Fine-tuned CNN",0.640625,0.640625
+"Silica_serie_010_t_17",10,"Silica",5,5.3125,"Fine-tuned CNN",0.3125,0.3125
+"Silica_serie_010_t_22",10,"Silica",2,2.4609375,"Fine-tuned CNN",0.4609375,0.4609375
+"Silica_serie_010_t_23",10,"Silica",2,2.3203125,"Fine-tuned CNN",0.3203125,0.3203125
+"Silica_serie_025_t_01",25,"Silica",1,2.328125,"Fine-tuned CNN",1.328125,1.328125
+"Silica_serie_025_t_04",25,"Silica",1,2.546875,"Fine-tuned CNN",1.546875,1.546875
+"Silica_serie_025_t_07",25,"Silica",2,2.8359375,"Fine-tuned CNN",0.8359375,0.8359375
+"Silica_serie_025_t_09",25,"Silica",4,3.6640625,"Fine-tuned CNN",-0.3359375,0.3359375
+"Silica_serie_025_t_14",25,"Silica",3,3.3203125,"Fine-tuned CNN",0.3203125,0.3203125
+"Silica_serie_025_t_17",25,"Silica",3,2.3203125,"Fine-tuned CNN",-0.6796875,0.6796875
+"Silica_serie_025_t_22",25,"Silica",0,0,"Fine-tuned CNN",0,0
+"Silica_serie_025_t_23",25,"Silica",0,0,"Fine-tuned CNN",0,0
+"Silica_serie_033_t_01",33,"Silica",14,15.7578125,"Fine-tuned CNN",1.7578125,1.7578125
+"Silica_serie_033_t_04",33,"Silica",45,45.21875,"Fine-tuned CNN",0.21875,0.21875
+"Silica_serie_033_t_07",33,"Silica",42,43.21875,"Fine-tuned CNN",1.21875,1.21875
+"Silica_serie_033_t_11",33,"Silica",52,45.4375,"Fine-tuned CNN",-6.5625,6.5625
+"Silica_serie_033_t_14",33,"Silica",43,40.28125,"Fine-tuned CNN",-2.71875,2.71875
+"Silica_serie_033_t_17",33,"Silica",47,44.21875,"Fine-tuned CNN",-2.78125,2.78125
+"Silica_serie_033_t_20",33,"Silica",48,44.59375,"Fine-tuned CNN",-3.40625,3.40625
+"Silica_serie_033_t_23",33,"Silica",41,38.65625,"Fine-tuned CNN",-2.34375,2.34375
+"Silica_serie_042_t_01",42,"Silica",3,4.34375,"Fine-tuned CNN",1.34375,1.34375
+"Silica_serie_042_t_04",42,"Silica",12,9.84375,"Fine-tuned CNN",-2.15625,2.15625
+"Silica_serie_042_t_08",42,"Silica",15,18.515625,"Fine-tuned CNN",3.515625,3.515625
+"Silica_serie_042_t_12",42,"Silica",25,28.234375,"Fine-tuned CNN",3.234375,3.234375
+"Silica_serie_042_t_14",42,"Silica",25,25.65625,"Fine-tuned CNN",0.65625,0.65625
+"Silica_serie_042_t_17",42,"Silica",23,25.140625,"Fine-tuned CNN",2.140625,2.140625
+"Silica_serie_042_t_20",42,"Silica",20,18.03125,"Fine-tuned CNN",-1.96875,1.96875
+"Silica_serie_042_t_23",42,"Silica",20,19.6875,"Fine-tuned CNN",-0.3125,0.3125
+"Silica_serie_048_t_01",48,"Silica",6,7.5507812,"Fine-tuned CNN",1.5507812,1.5507812
+"Silica_serie_048_t_05",48,"Silica",23,24.84375,"Fine-tuned CNN",1.84375,1.84375
+"Silica_serie_048_t_09",48,"Silica",32,28.09375,"Fine-tuned CNN",-3.90625,3.90625
+"Silica_serie_048_t_12",48,"Silica",32,28.71875,"Fine-tuned CNN",-3.28125,3.28125
+"Silica_serie_048_t_16",48,"Silica",28,27.09375,"Fine-tuned CNN",-0.90625,0.90625
+"Silica_serie_048_t_19",48,"Silica",28,31.15625,"Fine-tuned CNN",3.15625,3.15625
+"Silica_serie_048_t_23",48,"Silica",25,22.046875,"Fine-tuned CNN",-2.953125,2.953125
+"Silica_serie_050_t_01",50,"Silica",6,6.4453125,"Fine-tuned CNN",0.4453125,0.4453125
+"Silica_serie_050_t_05",50,"Silica",24,21.5,"Fine-tuned CNN",-2.5,2.5
+"Silica_serie_050_t_07",50,"Silica",21,23.484375,"Fine-tuned CNN",2.484375,2.484375
+"Silica_serie_050_t_10",50,"Silica",19,20.3125,"Fine-tuned CNN",1.3125,1.3125
+"Silica_serie_050_t_14",50,"Silica",17,16.8125,"Fine-tuned CNN",-0.1875,0.1875
+"Silica_serie_050_t_17",50,"Silica",17,18.71875,"Fine-tuned CNN",1.71875,1.71875
+"Silica_serie_050_t_20",50,"Silica",19,19.0625,"Fine-tuned CNN",0.0625,0.0625
+"Silica_serie_050_t_23",50,"Silica",20,20.125,"Fine-tuned CNN",0.125,0.125
+"Silica_serie_056_t_01",56,"Silica",6,8.375,"Fine-tuned CNN",2.375,2.375
+"Silica_serie_056_t_04",56,"Silica",21,20.9375,"Fine-tuned CNN",-0.0625,0.0625
+"Silica_serie_056_t_07",56,"Silica",22,25.40625,"Fine-tuned CNN",3.40625,3.40625
+"Silica_serie_056_t_10",56,"Silica",26,24.828125,"Fine-tuned CNN",-1.171875,1.171875
+"Silica_serie_056_t_13",56,"Silica",30,27.03125,"Fine-tuned CNN",-2.96875,2.96875
+"Silica_serie_056_t_17",56,"Silica",22,20.96875,"Fine-tuned CNN",-1.03125,1.03125
+"Silica_serie_056_t_20",56,"Silica",24,24.96875,"Fine-tuned CNN",0.96875,0.96875
+"Silica_serie_056_t_23",56,"Silica",25,23.5,"Fine-tuned CNN",-1.5,1.5
+"Silica_serie_058_t_01",58,"Silica",4,4.2890625,"Fine-tuned CNN",0.2890625,0.2890625
+"Silica_serie_058_t_04",58,"Silica",20,15.328125,"Fine-tuned CNN",-4.671875,4.671875
+"Silica_serie_058_t_08",58,"Silica",27,25.03125,"Fine-tuned CNN",-1.96875,1.96875
+"Silica_serie_058_t_10",58,"Silica",20,20.296875,"Fine-tuned CNN",0.296875,0.296875
+"Silica_serie_058_t_14",58,"Silica",21,22.0625,"Fine-tuned CNN",1.0625,1.0625
+"Silica_serie_058_t_17",58,"Silica",22,22.75,"Fine-tuned CNN",0.75,0.75
+"Silica_serie_058_t_20",58,"Silica",21,20.3125,"Fine-tuned CNN",-0.6875,0.6875
+"Silica_serie_058_t_23",58,"Silica",18,18.828125,"Fine-tuned CNN",0.828125,0.828125

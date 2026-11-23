@@ -1,0 +1,3 @@
+# cell counting benchmark  Matched-image comparison of counting methods. Keep chamber identifiers when resampling; images within one chamber are related.  See the [shared data dictionary](../README.md) for column definitions, units, condition codes and replicate structure. All values are final plotting values; empty fields are missing, not zero.  | Table | Rows | Observation | |---|---:|---|
+| [matched_cell_predictions.csv](matched_cell_predictions.csv) | 936 | Observation or grouped summary at the identifiers in the table |
+| [metrics.csv](metrics.csv) | 72 | One method, particle type and error metric |

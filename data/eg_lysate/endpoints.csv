@@ -1,0 +1,7 @@
+"injection_order","condition","peak_area_au","incubation_h"
+5,"AFT induced +NAD",4751,4
+6,"AFT induced -NAD",5338,4
+7,"AFT non-induced +NAD",5421,4
+8,"AFT non-induced -NAD",5391,4
+9,"WT",5485,4
+10,"Water control",5506,4

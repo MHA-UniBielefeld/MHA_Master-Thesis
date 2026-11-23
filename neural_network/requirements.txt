@@ -1,0 +1,10 @@
+numpy
+pandas
+torch
+torchvision
+opencv-python
+nd2
+dask[array]
+scikit-learn
+matplotlib
+joblib

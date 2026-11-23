@@ -1,0 +1,181 @@
+"sample_id","condition","replicate","replicate_scope","time_h","analyte","peak_area_au"
+17,"WT -Glc",1,"Longitudinal culture identifier",24,"ethylene_glycol",0
+18,"WT +Glc",2,"Longitudinal culture identifier",24,"ethylene_glycol",0
+19,"WT +Glc",1,"Longitudinal culture identifier",24,"ethylene_glycol",0
+20,"WT -Glc",2,"Longitudinal culture identifier",24,"ethylene_glycol",0
+21,"WT 1% EG",1,"Longitudinal culture identifier",24,"ethylene_glycol",35101
+22,"WT 1% EG",2,"Longitudinal culture identifier",24,"ethylene_glycol",33716
+23,"WT 0.5% EG",1,"Longitudinal culture identifier",24,"ethylene_glycol",16407
+24,"WT 0.5% EG",2,"Longitudinal culture identifier",24,"ethylene_glycol",16592
+25,"AFT +Glc +Dox",1,"Longitudinal culture identifier",24,"ethylene_glycol",0
+26,"AFT +Glc +Dox",2,"Longitudinal culture identifier",24,"ethylene_glycol",0
+27,"AFT -Glc +Dox",1,"Longitudinal culture identifier",24,"ethylene_glycol",0
+28,"AFT -Glc +Dox",2,"Longitudinal culture identifier",24,"ethylene_glycol",0
+29,"AFT 1% EG +Dox",1,"Longitudinal culture identifier",24,"ethylene_glycol",31516
+30,"AFT 1% EG +Dox",2,"Longitudinal culture identifier",24,"ethylene_glycol",31521
+31,"AFT 1% EG -Dox",1,"Longitudinal culture identifier",24,"ethylene_glycol",30248
+32,"AFT 1% EG -Dox",2,"Longitudinal culture identifier",24,"ethylene_glycol",31452
+33,"AFT 0.5% EG +Dox",1,"Longitudinal culture identifier",24,"ethylene_glycol",14527
+34,"AFT 0.5% EG +Dox",2,"Longitudinal culture identifier",24,"ethylene_glycol",14900
+35,"WT +Glc",1,"Longitudinal culture identifier",48,"ethylene_glycol",0
+36,"WT +Glc",2,"Longitudinal culture identifier",48,"ethylene_glycol",0
+37,"WT -Glc",1,"Longitudinal culture identifier",48,"ethylene_glycol",0
+38,"WT -Glc",2,"Longitudinal culture identifier",48,"ethylene_glycol",0
+39,"WT 1% EG",1,"Longitudinal culture identifier",48,"ethylene_glycol",33351
+40,"WT 1% EG",2,"Longitudinal culture identifier",48,"ethylene_glycol",33201
+41,"WT 0.5% EG",1,"Longitudinal culture identifier",48,"ethylene_glycol",16069
+42,"WT 0.5% EG",2,"Longitudinal culture identifier",48,"ethylene_glycol",15982
+43,"AFT +Glc +Dox",1,"Longitudinal culture identifier",48,"ethylene_glycol",0
+44,"AFT +Glc +Dox",2,"Longitudinal culture identifier",48,"ethylene_glycol",0
+45,"AFT -Glc +Dox",1,"Longitudinal culture identifier",48,"ethylene_glycol",0
+46,"AFT -Glc +Dox",2,"Longitudinal culture identifier",48,"ethylene_glycol",0
+47,"AFT 1% EG +Dox",1,"Longitudinal culture identifier",48,"ethylene_glycol",32007
+48,"AFT 1% EG +Dox",2,"Longitudinal culture identifier",48,"ethylene_glycol",30519
+49,"AFT 1% EG -Dox",1,"Longitudinal culture identifier",48,"ethylene_glycol",31254
+50,"AFT 1% EG -Dox",2,"Longitudinal culture identifier",48,"ethylene_glycol",30434
+51,"AFT 0.5% EG +Dox",1,"Longitudinal culture identifier",48,"ethylene_glycol",14173
+52,"AFT 0.5% EG +Dox",2,"Longitudinal culture identifier",48,"ethylene_glycol",14378
+53,"WT +Glc",1,"Longitudinal culture identifier",72,"ethylene_glycol",0
+54,"WT +Glc",2,"Longitudinal culture identifier",72,"ethylene_glycol",0
+55,"WT -Glc",1,"Longitudinal culture identifier",72,"ethylene_glycol",0
+56,"WT -Glc",2,"Longitudinal culture identifier",72,"ethylene_glycol",0
+57,"WT 1% EG",1,"Longitudinal culture identifier",72,"ethylene_glycol",33202
+58,"WT 1% EG",2,"Longitudinal culture identifier",72,"ethylene_glycol",32975
+59,"WT 0.5% EG",1,"Longitudinal culture identifier",72,"ethylene_glycol",14959
+60,"WT 0.5% EG",2,"Longitudinal culture identifier",72,"ethylene_glycol",16438
+61,"AFT +Glc +Dox",1,"Longitudinal culture identifier",72,"ethylene_glycol",0
+62,"AFT +Glc +Dox",2,"Longitudinal culture identifier",72,"ethylene_glycol",0
+63,"AFT -Glc +Dox",1,"Longitudinal culture identifier",72,"ethylene_glycol",0
+64,"AFT -Glc +Dox",2,"Longitudinal culture identifier",72,"ethylene_glycol",0
+65,"AFT 1% EG +Dox",1,"Longitudinal culture identifier",72,"ethylene_glycol",30858
+66,"AFT 1% EG +Dox",2,"Longitudinal culture identifier",72,"ethylene_glycol",31152
+67,"AFT 1% EG -Dox",1,"Longitudinal culture identifier",72,"ethylene_glycol",29464
+68,"AFT 1% EG -Dox",2,"Longitudinal culture identifier",72,"ethylene_glycol",32151
+69,"AFT 0.5% EG +Dox",1,"Longitudinal culture identifier",72,"ethylene_glycol",13916
+70,"AFT 0.5% EG +Dox",2,"Longitudinal culture identifier",72,"ethylene_glycol",13531
+71,"WT +Glc",1,"Longitudinal culture identifier",96,"ethylene_glycol",0
+72,"WT +Glc",2,"Longitudinal culture identifier",96,"ethylene_glycol",0
+73,"WT -Glc",1,"Longitudinal culture identifier",96,"ethylene_glycol",0
+74,"WT -Glc",2,"Longitudinal culture identifier",96,"ethylene_glycol",0
+75,"WT 1% EG",1,"Longitudinal culture identifier",96,"ethylene_glycol",34378
+76,"WT 1% EG",2,"Longitudinal culture identifier",96,"ethylene_glycol",34378
+77,"WT 0.5% EG",1,"Longitudinal culture identifier",96,"ethylene_glycol",14131
+78,"WT 0.5% EG",2,"Longitudinal culture identifier",96,"ethylene_glycol",15513
+79,"AFT +Glc +Dox",1,"Longitudinal culture identifier",96,"ethylene_glycol",0
+80,"AFT +Glc +Dox",2,"Longitudinal culture identifier",96,"ethylene_glycol",0
+81,"AFT -Glc +Dox",1,"Longitudinal culture identifier",96,"ethylene_glycol",0
+82,"AFT -Glc +Dox",2,"Longitudinal culture identifier",96,"ethylene_glycol",0
+83,"AFT 1% EG +Dox",1,"Longitudinal culture identifier",96,"ethylene_glycol",31439
+84,"AFT 1% EG +Dox",2,"Longitudinal culture identifier",96,"ethylene_glycol",29983
+85,"AFT 1% EG -Dox",1,"Longitudinal culture identifier",96,"ethylene_glycol",30020
+86,"AFT 1% EG -Dox",2,"Longitudinal culture identifier",96,"ethylene_glycol",32060
+87,"AFT 0.5% EG +Dox",1,"Longitudinal culture identifier",96,"ethylene_glycol",13912
+88,"AFT 0.5% EG +Dox",2,"Longitudinal culture identifier",96,"ethylene_glycol",0
+25,"WT +Glc",1,"Endpoint pair index; longitudinal flask identity not established",120,"ethylene_glycol",0
+26,"WT +Glc",2,"Endpoint pair index; longitudinal flask identity not established",120,"ethylene_glycol",0
+27,"WT -Glc",1,"Endpoint pair index; longitudinal flask identity not established",120,"ethylene_glycol",0
+28,"WT -Glc",2,"Endpoint pair index; longitudinal flask identity not established",120,"ethylene_glycol",0
+29,"WT 1% EG",1,"Endpoint pair index; longitudinal flask identity not established",120,"ethylene_glycol",27932
+30,"WT 1% EG",2,"Endpoint pair index; longitudinal flask identity not established",120,"ethylene_glycol",30088
+31,"WT 0.5% EG",1,"Endpoint pair index; longitudinal flask identity not established",120,"ethylene_glycol",16454
+32,"WT 0.5% EG",2,"Endpoint pair index; longitudinal flask identity not established",120,"ethylene_glycol",14111
+33,"AFT +Glc +Dox",1,"Endpoint pair index; longitudinal flask identity not established",120,"ethylene_glycol",0
+34,"AFT 0.5% EG +Dox",1,"Endpoint pair index; longitudinal flask identity not established",120,"ethylene_glycol",13205
+35,"AFT 0.5% EG +Dox",2,"Endpoint pair index; longitudinal flask identity not established",120,"ethylene_glycol",13689
+36,"AFT 1% EG -Dox",1,"Endpoint pair index; longitudinal flask identity not established",120,"ethylene_glycol",27299
+37,"AFT 1% EG +Dox",1,"Endpoint pair index; longitudinal flask identity not established",120,"ethylene_glycol",26589
+38,"AFT 1% EG -Dox",2,"Endpoint pair index; longitudinal flask identity not established",120,"ethylene_glycol",27649
+39,"AFT 1% EG +Dox",2,"Endpoint pair index; longitudinal flask identity not established",120,"ethylene_glycol",26847
+40,"AFT -Glc +Dox",1,"Endpoint pair index; longitudinal flask identity not established",120,"ethylene_glycol",0
+41,"AFT +Glc +Dox",2,"Endpoint pair index; longitudinal flask identity not established",120,"ethylene_glycol",0
+42,"AFT -Glc +Dox",2,"Endpoint pair index; longitudinal flask identity not established",120,"ethylene_glycol",0
+17,"WT -Glc",1,"Longitudinal culture identifier",24,"glucose",851
+18,"WT +Glc",2,"Longitudinal culture identifier",24,"glucose",50769
+19,"WT +Glc",1,"Longitudinal culture identifier",24,"glucose",53666
+20,"WT -Glc",2,"Longitudinal culture identifier",24,"glucose",0
+21,"WT 1% EG",1,"Longitudinal culture identifier",24,"glucose",0
+22,"WT 1% EG",2,"Longitudinal culture identifier",24,"glucose",0
+23,"WT 0.5% EG",1,"Longitudinal culture identifier",24,"glucose",0
+24,"WT 0.5% EG",2,"Longitudinal culture identifier",24,"glucose",0
+25,"AFT +Glc +Dox",1,"Longitudinal culture identifier",24,"glucose",54414
+26,"AFT +Glc +Dox",2,"Longitudinal culture identifier",24,"glucose",51340
+27,"AFT -Glc +Dox",1,"Longitudinal culture identifier",24,"glucose",1776
+28,"AFT -Glc +Dox",2,"Longitudinal culture identifier",24,"glucose",1232
+29,"AFT 1% EG +Dox",1,"Longitudinal culture identifier",24,"glucose",0
+30,"AFT 1% EG +Dox",2,"Longitudinal culture identifier",24,"glucose",1533
+31,"AFT 1% EG -Dox",1,"Longitudinal culture identifier",24,"glucose",1442
+32,"AFT 1% EG -Dox",2,"Longitudinal culture identifier",24,"glucose",1488
+33,"AFT 0.5% EG +Dox",1,"Longitudinal culture identifier",24,"glucose",1437
+34,"AFT 0.5% EG +Dox",2,"Longitudinal culture identifier",24,"glucose",1302
+35,"WT +Glc",1,"Longitudinal culture identifier",48,"glucose",51984
+36,"WT +Glc",2,"Longitudinal culture identifier",48,"glucose",53078
+37,"WT -Glc",1,"Longitudinal culture identifier",48,"glucose",1633
+38,"WT -Glc",2,"Longitudinal culture identifier",48,"glucose",1846
+39,"WT 1% EG",1,"Longitudinal culture identifier",48,"glucose",1682
+40,"WT 1% EG",2,"Longitudinal culture identifier",48,"glucose",1531
+41,"WT 0.5% EG",1,"Longitudinal culture identifier",48,"glucose",1530
+42,"WT 0.5% EG",2,"Longitudinal culture identifier",48,"glucose",1423
+43,"AFT +Glc +Dox",1,"Longitudinal culture identifier",48,"glucose",49862
+44,"AFT +Glc +Dox",2,"Longitudinal culture identifier",48,"glucose",49122
+45,"AFT -Glc +Dox",1,"Longitudinal culture identifier",48,"glucose",1681
+46,"AFT -Glc +Dox",2,"Longitudinal culture identifier",48,"glucose",1339
+47,"AFT 1% EG +Dox",1,"Longitudinal culture identifier",48,"glucose",1292
+48,"AFT 1% EG +Dox",2,"Longitudinal culture identifier",48,"glucose",1494
+49,"AFT 1% EG -Dox",1,"Longitudinal culture identifier",48,"glucose",1375
+50,"AFT 1% EG -Dox",2,"Longitudinal culture identifier",48,"glucose",0
+51,"AFT 0.5% EG +Dox",1,"Longitudinal culture identifier",48,"glucose",0
+52,"AFT 0.5% EG +Dox",2,"Longitudinal culture identifier",48,"glucose",0
+53,"WT +Glc",1,"Longitudinal culture identifier",72,"glucose",44445
+54,"WT +Glc",2,"Longitudinal culture identifier",72,"glucose",46946
+55,"WT -Glc",1,"Longitudinal culture identifier",72,"glucose",0
+56,"WT -Glc",2,"Longitudinal culture identifier",72,"glucose",0
+57,"WT 1% EG",1,"Longitudinal culture identifier",72,"glucose",0
+58,"WT 1% EG",2,"Longitudinal culture identifier",72,"glucose",0
+59,"WT 0.5% EG",1,"Longitudinal culture identifier",72,"glucose",0
+60,"WT 0.5% EG",2,"Longitudinal culture identifier",72,"glucose",0
+61,"AFT +Glc +Dox",1,"Longitudinal culture identifier",72,"glucose",48891
+62,"AFT +Glc +Dox",2,"Longitudinal culture identifier",72,"glucose",48780
+63,"AFT -Glc +Dox",1,"Longitudinal culture identifier",72,"glucose",0
+64,"AFT -Glc +Dox",2,"Longitudinal culture identifier",72,"glucose",0
+65,"AFT 1% EG +Dox",1,"Longitudinal culture identifier",72,"glucose",0
+66,"AFT 1% EG +Dox",2,"Longitudinal culture identifier",72,"glucose",0
+67,"AFT 1% EG -Dox",1,"Longitudinal culture identifier",72,"glucose",0
+68,"AFT 1% EG -Dox",2,"Longitudinal culture identifier",72,"glucose",0
+69,"AFT 0.5% EG +Dox",1,"Longitudinal culture identifier",72,"glucose",0
+70,"AFT 0.5% EG +Dox",2,"Longitudinal culture identifier",72,"glucose",0
+71,"WT +Glc",1,"Longitudinal culture identifier",96,"glucose",35221
+72,"WT +Glc",2,"Longitudinal culture identifier",96,"glucose",36050
+73,"WT -Glc",1,"Longitudinal culture identifier",96,"glucose",0
+74,"WT -Glc",2,"Longitudinal culture identifier",96,"glucose",0
+75,"WT 1% EG",1,"Longitudinal culture identifier",96,"glucose",0
+76,"WT 1% EG",2,"Longitudinal culture identifier",96,"glucose",0
+77,"WT 0.5% EG",1,"Longitudinal culture identifier",96,"glucose",0
+78,"WT 0.5% EG",2,"Longitudinal culture identifier",96,"glucose",0
+79,"AFT +Glc +Dox",1,"Longitudinal culture identifier",96,"glucose",45319
+80,"AFT +Glc +Dox",2,"Longitudinal culture identifier",96,"glucose",50088
+81,"AFT -Glc +Dox",1,"Longitudinal culture identifier",96,"glucose",0
+82,"AFT -Glc +Dox",2,"Longitudinal culture identifier",96,"glucose",0
+83,"AFT 1% EG +Dox",1,"Longitudinal culture identifier",96,"glucose",0
+84,"AFT 1% EG +Dox",2,"Longitudinal culture identifier",96,"glucose",0
+85,"AFT 1% EG -Dox",1,"Longitudinal culture identifier",96,"glucose",0
+86,"AFT 1% EG -Dox",2,"Longitudinal culture identifier",96,"glucose",0
+87,"AFT 0.5% EG +Dox",1,"Longitudinal culture identifier",96,"glucose",0
+88,"AFT 0.5% EG +Dox",2,"Longitudinal culture identifier",96,"glucose",0
+25,"WT +Glc",1,"Endpoint pair index; longitudinal flask identity not established",120,"glucose",25283
+26,"WT +Glc",2,"Endpoint pair index; longitudinal flask identity not established",120,"glucose",21852
+27,"WT -Glc",1,"Endpoint pair index; longitudinal flask identity not established",120,"glucose",3575
+28,"WT -Glc",2,"Endpoint pair index; longitudinal flask identity not established",120,"glucose",3338
+29,"WT 1% EG",1,"Endpoint pair index; longitudinal flask identity not established",120,"glucose",3329
+30,"WT 1% EG",2,"Endpoint pair index; longitudinal flask identity not established",120,"glucose",3697
+31,"WT 0.5% EG",1,"Endpoint pair index; longitudinal flask identity not established",120,"glucose",4042
+32,"WT 0.5% EG",2,"Endpoint pair index; longitudinal flask identity not established",120,"glucose",3382
+33,"AFT +Glc +Dox",1,"Endpoint pair index; longitudinal flask identity not established",120,"glucose",27739
+34,"AFT 0.5% EG +Dox",1,"Endpoint pair index; longitudinal flask identity not established",120,"glucose",3262
+35,"AFT 0.5% EG +Dox",2,"Endpoint pair index; longitudinal flask identity not established",120,"glucose",3222
+36,"AFT 1% EG -Dox",1,"Endpoint pair index; longitudinal flask identity not established",120,"glucose",3373
+37,"AFT 1% EG +Dox",1,"Endpoint pair index; longitudinal flask identity not established",120,"glucose",3070
+38,"AFT 1% EG -Dox",2,"Endpoint pair index; longitudinal flask identity not established",120,"glucose",3215
+39,"AFT 1% EG +Dox",2,"Endpoint pair index; longitudinal flask identity not established",120,"glucose",3086
+40,"AFT -Glc +Dox",1,"Endpoint pair index; longitudinal flask identity not established",120,"glucose",3702
+41,"AFT +Glc +Dox",2,"Endpoint pair index; longitudinal flask identity not established",120,"glucose",27865
+42,"AFT -Glc +Dox",2,"Endpoint pair index; longitudinal flask identity not established",120,"glucose",3405

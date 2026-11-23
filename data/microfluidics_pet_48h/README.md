@@ -1,0 +1,3 @@
+# microfluidics pet 48h  Earlier PET particle time course at six-hour intervals. The primary observations contain the selected chambers and frames; the summary table also includes the appendix comparison.  See the [shared data dictionary](../README.md) for column definitions, units, condition codes and replicate structure. All values are final plotting values; empty fields are missing, not zero.  | Table | Rows | Observation | |---|---:|---|
+| [pet48_summary.csv](pet48_summary.csv) | 36 | Observation or grouped summary at the identifiers in the table |
+| [pet48_primary_timecourses.csv](pet48_primary_timecourses.csv) | 291 | Observation or grouped summary at the identifiers in the table |
