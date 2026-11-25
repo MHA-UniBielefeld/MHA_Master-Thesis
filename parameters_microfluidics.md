@@ -26,29 +26,9 @@ The selected heatmap orders each material's full cell-change trajectories by Euc
 
 The fixed-effect analysis uses `log(1 + particles) ~ intact_cells + factor(frame) + factor(chamber)`, with chamber-cluster HC1 uncertainty. The matched counting-method benchmark uses shared images. The descriptive chamber bootstrap uses seed 20261111, 1,500 resamples and 2.5%/97.5% quantiles. These are different observational levels; do not pool them with frame-level tables.
 
-## Earlier particle detector
+## Particle detection
 
-`CountParticles_SilicaPET_3h_parallel.py` is an earlier mask/distance-transform detector, not the final TrackMate detector. Its parser declarations are listed in its companion README; use `python ... --help` for the complete interface after installing the imports.
-
-| Parameter family | Interpretation |
-|---|---|
-| Input/output and workers | ND2/input path, export directory and number of parallel processes; more workers increase memory and disk traffic |
-| Expected radius | Particle radius used to derive filtering and peak-separation scales; preserve the units stated by the option |
-| `clip_p`, `use_log`, `bg_radius_px` | Intensity percentile clipping, logarithmic transform and background-removal radius in pixels |
-| `flood_frac` | Foreground fraction at which the mask is considered flooded (default 0.85) |
-| `largest_cc_frac` | Maximum-component image fraction triggering flood handling (default 0.70) |
-| `rescue_enable` | Enable local-threshold rescue of flooded masks |
-| `rescue_window_factor` | Sauvola window scale relative to expected radius (default 8) |
-| `rescue_k_start`, `rescue_k_step` | Starting Sauvola k (0) and iteration step (-0.05) |
-| `rescue_target_mask_frac` | Target maximum foreground fraction in rescue (0.60) |
-| `close_px`, `fill_holes` | Morphological closing radius in pixels and hole filling |
-| `fillholes_max_cc_frac` | Largest component fraction eligible for hole filling (0.15) |
-| `skip_fillholes_if_border` | Avoid filling components touching the image border |
-| `dist_sigma` | Smoothing of the distance transform before peak detection |
-| `peak_min_distance_px` | Minimum peak separation in pixels; separates nearby objects |
-| `peak_min_radius_px` | Minimum accepted distance-transform peak radius in pixels |
-
-The actual final TrackMate settings are retained in the original combined observation table (`trackmate_radius_um`, `trackmate_threshold`), not inferred from these earlier detector settings. TrackMate reconstruction/join scripts operate on exported spots; they do not substitute this detector for TrackMate.
+The earlier Python mask/distance-transform detector is included for the separate 6-h PET experiment; it is not the final TrackMate detector. Section 2.3.4 records the settings for the actual comparison: TrackMate LoG radius 0.8 µm; quality thresholds 15 (PET) and 1.5 (silica); no temporal linking. Fiji: background subtraction, median filtering, threshold 25, watershed, area 0.5–20 µm², calibration approximately 0.07335 µm/pixel. Original detector scripts, TrackMate runtime configuration, error log and spot exports are included. See [image-counting workflows](scripts/counting/README.md) and [export audit](data/microfluidics_silica_pet/source/README.md). The exact runtime flags of the 6-h detector are unavailable.
 
 ## Neural network
 

@@ -7,3 +7,9 @@ ergebnisse/
 *.pth
 !neural_network/models/DICtyCount_FineTuned_ResNet18_16Tiles_Std.pt
 # Keep the supplied inference checkpoint; ignore other training checkpoints.
+
+.venv*/
+results/
+results_v4/
+*.sqlite
+*.nd2

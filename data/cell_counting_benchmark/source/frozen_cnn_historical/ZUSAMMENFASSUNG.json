@@ -1,0 +1,10 @@
+{
+  "training_n": 687,
+  "validation_n": 157,
+  "test_n": 156,
+  "best_alpha": 10000.0,
+  "validation_MAE": 2.1930977918539836,
+  "test_MAE": 2.6849324061320377,
+  "input": "224px global + quadrants for embeddings; 2424px ND2 original read",
+  "note": "CNN encoder ImageNet pretrained and FROZEN; only Ridge count head is fitted; do not confuse with fine-tuned CNN"
+}

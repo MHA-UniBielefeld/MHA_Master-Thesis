@@ -1,0 +1,28 @@
+﻿split,partikelgruppe,methode,bilder,MAE,RMSE,Bias,MedAE
+train,gesamt,Klassische Bildanalyse,687,52.747,68.799,52.115,40
+train,gesamt,Cellpose-SAM,687,7.948,23.208,0.119,4
+train,gesamt,Cellpose + RF-Korrektur,687,2.365,10.21,0.195,0.998
+train,PET,Klassische Bildanalyse,346,79.402,91.732,78.934,63
+train,PET,Cellpose-SAM,346,3.364,4.474,-2.931,3
+train,PET,Cellpose + RF-Korrektur,346,1.408,5.697,-0.388,0.831
+train,Silica,Klassische Bildanalyse,341,25.701,31.589,24.903,21
+train,Silica,Cellpose-SAM,341,12.598,32.632,3.214,5
+train,Silica,Cellpose + RF-Korrektur,341,3.336,13.308,0.788,1.183
+validation,gesamt,Klassische Bildanalyse,157,44.924,60.499,44.656,32
+validation,gesamt,Cellpose-SAM,157,9.115,28.964,1.662,4
+validation,gesamt,Cellpose + RF-Korrektur,157,3.943,13.182,1.784,1.921
+validation,PET,Klassische Bildanalyse,77,71.818,83.591,71.818,56
+validation,PET,Cellpose-SAM,77,3.221,4.169,-2.909,2
+validation,PET,Cellpose + RF-Korrektur,77,1.923,2.415,0.465,1.727
+validation,Silica,Klassische Bildanalyse,80,19.038,21.391,18.512,18
+validation,Silica,Cellpose-SAM,80,14.788,40.369,6.062,5.5
+validation,Silica,Cellpose + RF-Korrektur,80,5.888,18.313,3.054,2.061
+test,gesamt,Klassische Bildanalyse,156,53.929,69.79,53.096,46.5
+test,gesamt,Cellpose-SAM,156,9.545,32.429,2.699,3
+test,gesamt,Cellpose + RF-Korrektur,156,5.623,17.699,0.493,2.008
+test,PET,Klassische Bildanalyse,77,72.714,83.691,71.208,58
+test,PET,Cellpose-SAM,77,2.831,4.118,-2.545,2
+test,PET,Cellpose + RF-Korrektur,77,4.11,13.728,-2.269,1.26
+test,Silica,Klassische Bildanalyse,79,35.62,52.832,35.443,24
+test,Silica,Cellpose-SAM,79,16.089,45.388,7.81,5
+test,Silica,Cellpose + RF-Korrektur,79,7.097,20.854,3.186,2.176

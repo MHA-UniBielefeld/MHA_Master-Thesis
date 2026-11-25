@@ -1,0 +1,6 @@
+﻿parameter,train_MAE,validation_MAE
+cp_n_minarea_600,7.9476,9.11465
+cp_n_minarea_300,7.89665,9.17197
+cp_n_minarea_150,10.8311,11.8981
+cp_n_minarea_50,149.029,162.682
+cp_n_minarea_0,155.381,169.344

@@ -1,0 +1,32 @@
+Dicty Mikrofluidik – Nachtlauf: 1000 Bilder in ORIGINALAUFLOESUNG
+========================================================================
+Stand: 2026-11-01 00:05:27
+Verarbeitet: 1000/1000; Fehler: 0; offen: 0
+Nur Phase-Kontrast: Kanal 0. Nur 42/5 ausgeschlossen.
+Bildquelle: Original-ND2 ohne Downsampling fuer beide Detektoren.
+Ziel: lebende_zellen (= manuell als morphologisch intakt klassifiziert).
+Chamber-Splits: alle Zeitpunkte einer Serie gehoeren zum selben Split.
+Train: Modellfit; Validation: Parameterauswahl; Test: nur abschliessende Auswertung.
+Kammer-Split nach PET/Silica UND maximaler Zellzahl stratifiziert.
+Klassik: klass_t0.25_r48 (min. Validation-MAE).
+Cellpose: cp_n_minarea_600 (min. Validation-MAE).
+RF-Wahl: depth_12_leaf_7 (Validation-MAE).
+Korrektur: RandomForest fuer Residuen aus Vollbild- und Segmentierungsmerkmalen.
+Methoden werden auf gleichen Testbildern verglichen.
+IMPORTANT: Nur 1 Versuchstag; keine Generalisierung auf neue Experimente belegt.
+Zeitreihen-Grafik: Nur ausgewaehlte Zeitpunkte, keine Tracking-Analyse.
+
+TEST-METRIKEN:
+split partikelgruppe                 methode  bilder    MAE   RMSE   Bias  MedAE
+ test         gesamt  Klassische Bildanalyse     156 53.929 69.790 53.096 46.500
+ test         gesamt            Cellpose-SAM     156  9.545 32.429  2.699  3.000
+ test         gesamt Cellpose + RF-Korrektur     156  5.623 17.699  0.493  2.008
+ test            PET  Klassische Bildanalyse      77 72.714 83.691 71.208 58.000
+ test            PET            Cellpose-SAM      77  2.831  4.118 -2.545  2.000
+ test            PET Cellpose + RF-Korrektur      77  4.110 13.728 -2.269  1.260
+ test         Silica  Klassische Bildanalyse      79 35.620 52.832 35.443 24.000
+ test         Silica            Cellpose-SAM      79 16.089 45.388  7.810  5.000
+ test         Silica Cellpose + RF-Korrektur      79  7.097 20.854  3.186  2.176
+
+Dateien: kammer_split.csv, parametersuche_*.csv, metriken.csv, metriken_gepaarter_test.csv, ergebnisse_alle.csv,
+ergebnisse_test.csv, 01...05*.png, merkmale_random_forest.csv, vorabtest*.png.

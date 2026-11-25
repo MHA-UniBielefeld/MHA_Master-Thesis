@@ -1,0 +1,4 @@
+﻿methode,bilder,MAE,RMSE,Bias
+Klassische Bildanalyse,156,53.9295,69.7901,53.0962
+Cellpose-SAM,156,9.54487,32.4289,2.69872
+Cellpose + RF-Korrektur,156,5.62302,17.6992,0.493257

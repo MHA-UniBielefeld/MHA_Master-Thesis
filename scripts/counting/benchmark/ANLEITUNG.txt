@@ -1,0 +1,93 @@
+D I C T Y  /  N A C H T L A U F  –  1.000 BILDER, ORIGINALE PIXELGROESSE
+===================================================================
+
+1) Alle drei Dateien aus dem ZIP hierhin entpacken:
+   D:\Dicty-Mikrofluidik\PET\20260519\CellCounting\
+
+2) START_NACHTLAUF.bat doppelklicken.
+   Beim ersten Start wird eine eigene virtuelle Python-Umgebung eingerichtet
+   (groesserer Download: GPU-PyTorch und Cellpose-Modellgewichte).
+   Windows-Python-Launcher 'py' und eine Python-Version 3.11/3.12/3.13 sind erforderlich,
+   empfohlen Python 3.12. Internet wird nur fuer Installation / Modell-Download gebraucht.
+
+3) VORABTEST wird ZUERST ausgefuehrt:
+   * Referenz-CSV und ND2 gefunden/eindeutig
+   * 1000 Bilder mit PET und Silica; Serie 42/Zeit 5 ausgeschlossen
+   * ganze Kammern nur im Train-, Validation- oder Test-Split
+   * PET/Silica und Kammer-Zellzahldichte in allen drei Teilmengen
+   * die drei zellreichsten Kammern je Gruppe auf Train/Test/Validierung verteilt
+   * Datenzugriff auf unterschiedliche echte ND2-Bilder, in voller Aufloesung
+   * GPU: CUDA-Verfuegbarkeit, Modell auf GPU, VRAM
+   * klassische Bildverarbeitung und Bildmerkmale
+   * echte Cellpose-Inferenz auf einem grossen Originalbild
+   * RandomForest-Fit, Matplotlib-Diagramm, Ausgabeordner schreibbar
+   * ausreichend freier RAM / Speicherplatz
+   Bei Fehler: ABBRUCH, KEIN NACHTLAUF. Fehlermeldung bleibt sichtbar.
+
+4) Erst wenn 'ALLE VORABTESTS BESTANDEN' erscheint, ENTER druecken.
+   Ab diesem Zeitpunkt laeuft das Skript ohne weitere Benutzereingaben.
+   Rechner anlassen; Windows-Energiesparmodus/automatisches Standby ausschalten.
+
+ERGEBNISSE:
+   D:\Dicty-Mikrofluidik\PET\20260519\CellCounting\Zellzaehlung_Nachtlauf_1000_Original_v2\
+   * ERGEBNISSE_ZUM_HOCHLADEN.zip  <-- morgen in ChatGPT hochladen
+   * kammer_split.csv  <-- festes, reproduzierbares Kammer-Splitting
+   * parametersuche_cellpose.csv / parametersuche_klassik.csv
+   * parametersuche_random_forest.csv  <-- Validation-MAE je Einstellung
+   * KURZBERICHT.txt / metriken*.csv / ergebnisse_test.csv
+   * 01_vergleich_test.png / 02_mae_nach_gruppe.png
+   * 03_fehlerverteilung_test.png / 04_zeitverlaeufe_beispiele.png
+   * 05_fehler_vs_zellzahl.png
+   * cellpose_overlay_auswahl/ fuer visuelle Plausibilitaetskontrolle
+   * nachtlauf.log / checkpoint_pro_bild.csv
+
+METHODEN:
+   Cellpose-SAM (`cpsam_v2`), klassischer lokaler Kontrast-Peak-Detektor,
+   und Cellpose plus bildabhaengiger RandomForest-Korrektur.
+   Kein Tracking, keine manuelle Segmentierung, kein Z-Stack, Fluoreszenz wird ignoriert.
+   Referenz ist `lebende_zellen` = als intakt eingestufte Zellen.
+
+GEGEN LEAKAGE:
+   Ganze Kammern werden auf TRAIN/VALIDATION/TEST aufgeteilt.
+   Kammern werden pro PET/Silica anhand der maximalen Zellzahl in vier
+   Dichtestufen geschichtet (niedrig/mittel/hoch/oberste 10%). Fuer die
+   sehr seltenen hohen Zellzahlen ist je Gruppe eine zellreiche Kammer
+   in Training, Test und Validierung reserviert.
+   TRAIN: RF-Korrekturmodell wird nur auf Trainingskammern trainiert.
+   VALIDATION: Aus 20 klassischen Einstellungen, 5 Cellpose-
+   Flaechenfiltern und 3 RF-Konfigurationen wird je die beste gewaehlt.
+   TEST: Die Testzellzahlen werden erst im abschliessenden Bericht
+   zur Fehlermessung verwendet, niemals fuer Parameterwahl/Training.
+   Das ist eine bewusst geschichtete Stichprobe, keine rein zufaellige
+   Verteilung. Einzelne seltene Ausreisser koennen Fehler stark praegen.
+   Nach Auswertung des Testsets sollte es nicht erneut fuer die
+   Modellwahl verwendet werden. Bei spaeteren Aufnahmen dieselbe
+   kammer_split.csv zur Zuordnung verwenden.
+
+LEISTUNG / SICHERHEIT:
+   Keine kuenstliche Verkleinerung der Detektoreingaben. Cellpose nutzt
+   GPU-Tile-Batches zunaechst 16, bei CUDA OOM automatisch 8,4,2,1.
+   OpenCV und RandomForest verwenden bis zu acht CPU-Threads.
+   Es wird nur ein Originalbild gleichzeitig aus der ND2 geladen,
+   nicht die gesamte ND2-Datei. Checkpoints pro verarbeitetem Bild.
+   Nach 8 direkt aufeinanderfolgenden Bildfehlern Stop + gespeicherte Teildaten.
+   Der Lauf ist nach erneutem Start fortsetzbar (gleiche Ausgabe / Inputs).
+   Die v2-Ausgabe liegt in einem NEUEN Verzeichnis, damit alte Splits und
+   Checkpoints nicht mit dieser geaenderten Auswertung vermischt werden.
+   WAeHREND des Laufs werden keine Testmetriken berechnet, nur Fortschritt.
+   Finale Diagramme und Modellvergleich entstehen nach dem letzten Bild.
+
+WICHTIG:
+   Kein Software-Selbsttest kann alle spaeter auftretenden ND2-Lesefehler,
+   Stromausfaelle, Windows-Updates oder GPU-Treiberprobleme ausschliessen.
+   Das Skript protokolliert die Fehler und speichert Zwischen-/Teilergebnisse.
+   Konstante Zeit fuer 1000 Bilder kann vor GPU-/ND2-Test nicht garantiert werden.
+   Geplante Laenge: moeglicherweise laenger als eine Nacht.
+
+   Die Referenz-CSV muss unter CellCounting\results.csv vorhanden sein;
+   wenn nur eine andere results*.csv dort liegt, wird diese erkannt.
+   ND2: primär Silica+PET_3h.nd2 im uebergeordneten Ordner.
+   Bei mehreren ND2-Dateien wird aus Sicherheitsgruenden abgebrochen.
+
+   SPRECHENDE DATEINAMEN WERDEN NICHT UEBERSCHRIEBEN, FALLS DIE KONFIGURATION
+   ODER QUELLDATEIEN SICH SEIT DEM ERSTEN START VERAENDERT HABEN.

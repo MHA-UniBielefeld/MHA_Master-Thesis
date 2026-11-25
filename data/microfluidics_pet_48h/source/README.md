@@ -1,0 +1,3 @@
+# Original PET time-course export
+
+`counts.long.csv` contains 592 frame-level particle counts across 37 selected-for-detection chambers at 6 h spacing, before the subsequent thesis-specific chamber/frame filtering. Of the 291 published primary observations, 290 match directly; the remaining baseline (chamber 44) matches the documented first-frame replacement in the historical R script. The source export and final plotting table are retained separately. The original Python detector is in `scripts/counting/pet_48h/`. Its runtime parameter JSON (`counts.long.params.json`) could not be recovered; default values in code are not proof of the actual command-line options used. The original ND2 acquisition is not bundled.

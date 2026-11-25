@@ -1,39 +1,28 @@
-# PET degradation in Dictyostelium discoideum: analysis documentation
+# Phagocytosis-Mediated Degradation of PET Particles in *Dictyostelium discoideum*
 
-This repository accompanies the Molecular Biotechnology master's thesis. It contains the analysis scripts and final numerical data underlying the thesis figures.
+Companion repository to the Molecular Biotechnology master's thesis. The focus is automated cell counting (DictyCount), particle detection and quantitative microfluidic analysis. Final numerical tables for the other experimental chapters are also included. This is a curated publication package, not the complete development archive.
 
-Start with [the data guide](data/README.md) to find an experiment, or [the neural-network guide](neural_network/README.md) to predict cell counts. [data_catalog.csv](data_catalog.csv) lists every exported table, its observational level, units and associated figure assets. Figure asset names are used instead of page-dependent figure numbers.
+## Start here
 
-## Contents
+| Topic | Entry point |
+|---|---|
+| Predict intact cells in microscopy images | [DictyCount setup and usage](neural_network/README.md) |
+| Particle detection and TrackMate settings | [Counting workflow](scripts/README.md) and [parameters](parameters_microfluidics.md) |
+| Data behind counting figures and appendix tables | [Counting index](counting_index.csv) |
+| All final numerical data | [Data guide](data/README.md), [catalog](data_catalog.csv) |
+| Original scientific analysis scripts | [Script index](script_index.csv) |
+| Historical figure-asset mapping | [Figure data index](figure_data_index.csv) |
 
-- `data/`: final figure data, separated by experiment. CSV, UTF-8, comma delimiter, decimal point, empty fields for missing values. One observation per row, one variable per column, one observational level per table.
-- `scripts/analysis/`: copies of project scripts in their original relative directory layout. Each script has a companion `*.README.md` describing its role, invocation and configuration. Historical analysis and manuscript/layout utilities are identified in the script index; they are not all required to regenerate the final plots.
-- `neural_network/`: the original training and prediction scripts with an English beginner guide, package list, labels and fixed chamber split.
-- `script_index.csv`: script inventory with original relative locations and documentation links.
-- `figure_data_index.csv`: mapping of manuscript figure assets to numerical tables; photographs, schematics and image montages do not have numerical plotting tables.
-
-The data tables already contain the values used for plotting. Import them directly; do not apply additional sample-processing factors. Units and the definition of each outcome remain necessary for interpreting the data.
-
-## Read the data in R
-
-```r
-library(readr)
-library(dplyr)
-d <- read_csv("data/lcms_bhet_timecourse/bhet_timecourse_observations.csv")
-d |> group_by(condition, time_d, feature_id) |>
-  summarise(n = sum(!is.na(value)),
-            mean = mean(value, na.rm = TRUE),
-            sd = sd(value, na.rm = TRUE), .groups = "drop")
-```
-
-Summary SDs describe the observations in each group, not confidence intervals. Keep repeated observations from the same flask or chamber linked by their identifiers.
+The final CNN checkpoint, original training and inference code, machine-readable labels, fixed chamber split, and predictions are included. The main particle readout is TrackMate; Fiji counts and fluorescence mask area are retained for the published comparison. Manual morphological cell counts underpin the microfluidic cell trajectories; CNN predictions are a separate benchmark.
 
 ## Reproduction scope
 
-The final CSV tables can be used without raw instrument files. The archived scripts document the actual analyses, including historical versions. Full raw-data reruns additionally require the original inputs at the paths referenced by each script. Dependencies, local paths and required inputs are described in the companion documentation. Do not execute the whole archive indiscriminately: some utilities write manuscript files or replace figure assets.
+Published CSVs contain final analysis values; do not apply additional preprocessing factors. The original analysis scripts are retained unchanged for transparency and may require missing historical inputs and the original project layout. Original ND2 acquisitions are not included. The original particle detectors, spot and aggregate exports, Fiji output, earlier PET count export, and classical/Cellpose/RF implementation are now included. The exact command-line parameters of the earlier PET detector could not be recovered. Four TrackMate chambers had interrupted exports; see the [export audit](data/microfluidics_silica_pet/source/README.md) for the limitation of historical zero filling. See the counting workflow for details.
 
-The trained neural-network checkpoint is included in `neural_network/models/`. After installing the listed dependencies, use it with your own compatible phase-contrast images as described in the beginner guide. The large original ND2 microscopy file is not included; exact retraining additionally requires that acquisition. No training or inference rerun is claimed for this publication package. Original package-version locks were not found; the package list is a dependency list, not a verified historical environment lock.
+`python scripts/reanalyse_counts.py --out results` recomputes the particle-to-cell summary and fixed-effects coefficients from the included observations (requires numpy and pandas). `Rscript validate_tables.R` checks the supplied numerical tables (requires R). Neither command performs image detection or retraining.
 
-## Export maintenance
+The original experimental tables and checkpoint are unchanged. Two additional CSVs were recomputed from published chamber observations for Fig. 3.14 and Table B.1. The figure asset index uses historical asset names and is not an archive of the figures themselves. The thesis-numbered counting index refers to the supplied thesis version (25 November 2026).
 
-`build_tables.R` is a maintainer utility: run `Rscript publication/build_tables.R` from the original thesis project root. It reads the established analysis outputs and writes this package's CSV tables. It requires base R only. It is not needed to open the published tables. It checks LC-MS means and sample SDs against the selected figure summaries.
+## Original counting implementations and data exports
+
+See [image-counting workflows](scripts/counting/README.md), [PET source export](data/microfluidics_pet_48h/source/README.md), [TrackMate/Fiji export audit](data/microfluidics_silica_pet/source/README.md) and [benchmark source results](data/cell_counting_benchmark/source/README.md). The archive excludes microscopy image stacks and development caches. Original code is preserved; full image-level execution has not been repeated.

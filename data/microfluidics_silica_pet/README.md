@@ -7,3 +7,8 @@
 | [summary_intact_percent.csv](summary_intact_percent.csv) | 46 | Observation or grouped summary at the identifiers in the table |
 | [particle_method_summary.csv](particle_method_summary.csv) | 138 | Observation or grouped summary at the identifiers in the table |
 | [exclusion_cell_summary.csv](exclusion_cell_summary.csv) | 92 | Observation or grouped summary at the identifiers in the table |
+
+Additional publication summaries (recomputed from `observations.csv` using [reanalyse_counts.py](../../scripts/reanalyse_counts.py)):
+
+- `particle_to_cell_summary.csv`: Fig. 3.14; mean, SD and n for absolute and initial-ratio-normalised counts.
+- `fixed_effects.csv`: Table B.1; beta, SE and 95% interval for the chamber/time fixed-effects models.

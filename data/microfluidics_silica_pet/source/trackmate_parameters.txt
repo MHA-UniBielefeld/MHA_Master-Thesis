@@ -1,0 +1,12 @@
+ND2=D:\Dicty-Mikrofluidik\PET\20260519\Silica+PET_3h.nd2
+series=1-140
+lastSilicaSeries=63
+targetChannel=2
+Silica radius_um=0.8
+Silica threshold=1.5
+Silica median=true
+PET radius_um=0.8
+PET threshold=15.0
+PET median=true
+subpixel=true
+fallback_dt_s=10800.0
