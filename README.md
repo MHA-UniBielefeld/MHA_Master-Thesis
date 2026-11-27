@@ -17,7 +17,7 @@ The final CNN checkpoint, original training and inference code, machine-readable
 
 ## Reproduction scope
 
-Published CSVs contain final analysis values; do not apply additional preprocessing factors. The original analysis scripts are retained unchanged for transparency and may require missing historical inputs and the original project layout. Original ND2 acquisitions are not included. The original particle detectors, spot and aggregate exports, Fiji output, earlier PET count export, and classical/Cellpose/RF implementation are now included. The exact command-line parameters of the earlier PET detector could not be recovered. See the counting workflow for details.
+Published CSVs contain final analysis values; do not apply additional preprocessing factors. The original analysis scripts are retained unchanged for transparency and may require missing historical inputs and the original project layout. Original ND2 acquisitions are not included. The original particle detectors, spot and aggregate exports, Fiji output, earlier PET count export, and classical/Cellpose/RF implementation are now included. The earlier PET detector uses the default detection parameters defined in the original Python script.
 
 `python scripts/reanalyse_counts.py --out results` recomputes the particle-to-cell summary and fixed-effects coefficients from the included observations (requires numpy and pandas). `Rscript validate_tables.R` checks the supplied numerical tables (requires R). Neither command performs image detection or retraining.
 
