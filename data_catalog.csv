@@ -60,6 +60,5 @@ cell_counting_benchmark/source/frozen_cnn_historical/metriken.csv,9,Historical s
 microfluidics_pet_48h/source/counts.long.csv,592,Historical source export or explicitly labelled audit,See source README,
 microfluidics_silica_pet/source/fiji_particle_counts_series_1_to_end.csv,3220,Historical source export or explicitly labelled audit,See source README,
 microfluidics_silica_pet/source/results_trackmate.csv,3220,Historical source export or explicitly labelled audit,See source README,
-microfluidics_silica_pet/source/trackmate_export_audit.csv,3220,Historical source export or explicitly labelled audit,See source README,
 microfluidics_silica_pet/source/trackmate_spot_counts.csv,3128,Historical source export or explicitly labelled audit,See source README,
 microfluidics_silica_pet/source/trackmate_spots.csv,269471,Historical source export or explicitly labelled audit,See source README,

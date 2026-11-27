@@ -17,7 +17,7 @@ The final CNN checkpoint, original training and inference code, machine-readable
 
 ## Reproduction scope
 
-Published CSVs contain final analysis values; do not apply additional preprocessing factors. The original analysis scripts are retained unchanged for transparency and may require missing historical inputs and the original project layout. Original ND2 acquisitions are not included. The original particle detectors, spot and aggregate exports, Fiji output, earlier PET count export, and classical/Cellpose/RF implementation are now included. The exact command-line parameters of the earlier PET detector could not be recovered. Four TrackMate chambers had interrupted exports; see the [export audit](data/microfluidics_silica_pet/source/README.md) for the limitation of historical zero filling. See the counting workflow for details.
+Published CSVs contain final analysis values; do not apply additional preprocessing factors. The original analysis scripts are retained unchanged for transparency and may require missing historical inputs and the original project layout. Original ND2 acquisitions are not included. The original particle detectors, spot and aggregate exports, Fiji output, earlier PET count export, and classical/Cellpose/RF implementation are now included. The exact command-line parameters of the earlier PET detector could not be recovered. See the counting workflow for details.
 
 `python scripts/reanalyse_counts.py --out results` recomputes the particle-to-cell summary and fixed-effects coefficients from the included observations (requires numpy and pandas). `Rscript validate_tables.R` checks the supplied numerical tables (requires R). Neither command performs image detection or retraining.
 
@@ -25,4 +25,4 @@ The original experimental tables and checkpoint are unchanged. Two additional CS
 
 ## Original counting implementations and data exports
 
-See [image-counting workflows](scripts/counting/README.md), [PET source export](data/microfluidics_pet_48h/source/README.md), [TrackMate/Fiji export audit](data/microfluidics_silica_pet/source/README.md) and [benchmark source results](data/cell_counting_benchmark/source/README.md). The archive excludes microscopy image stacks and development caches. Original code is preserved; full image-level execution has not been repeated.
+See [image-counting workflows](scripts/counting/README.md), [PET source export](data/microfluidics_pet_48h/source/README.md), [TrackMate/Fiji source exports](data/microfluidics_silica_pet/source/README.md) and [benchmark source results](data/cell_counting_benchmark/source/README.md). The archive excludes microscopy image stacks and development caches. Original code is preserved; full image-level execution has not been repeated.

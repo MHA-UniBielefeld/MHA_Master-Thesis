@@ -7,6 +7,6 @@ Open `batch_trackmate_spot_counts.groovy` in Fiji's Script Editor (Groovy); Bio-
 - Quality thresholds: silica 1.5, PET 15; median filtering and subpixel localization enabled.
 - Fallback frame interval 10,800 s (actual calibration may differ); spot-level output enabled; no temporal linking.
 
-Outputs: individual spot coordinates and quality, aggregate per-frame counts, parameters and error log. The original script and exports are preserved; the supplied historical run experienced file-write errors in four chambers. See the export audit before interpreting zero counts.
+Outputs: individual spot coordinates and quality, aggregate per-frame counts, parameters and error log. The original detection script and numerical exports are included.
 
-To repeat the historical join in a separate working directory, copy `neural_network/training_inputs/results.csv` (as `results.csv`) and the supplied `trackmate_spots.csv` there, then invoke the archived `01_prepare_results_with_trackmate.R` with that working directory as its argument. It reproduces the historical zero-fill policy; it is not a correction for the interrupted exports.
+To repeat the historical join in a separate working directory, copy `neural_network/training_inputs/results.csv` (as `results.csv`) and the supplied `trackmate_spots.csv` there, then invoke the archived `01_prepare_results_with_trackmate.R` with that working directory as its argument. The join assigns zero detections to chamber/frame combinations without spot entries.

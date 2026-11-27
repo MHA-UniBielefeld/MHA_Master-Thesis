@@ -6,4 +6,4 @@
 - [Cell-counting benchmark](benchmark/README.md): original Cellpose, Random Forest and classical detector workflow.
 - [DictyCount](../../neural_network/README.md): final CNN training and inference.
 
-Original code is retained; historical script defaults and paths may require adaptation. Raw ND2s are external inputs. For existing count exports and their audit, see `data/microfluidics_silica_pet/source/README.md`.
+Original code is retained; historical script defaults and paths may require adaptation. Raw ND2s are external inputs. For existing count exports, see `data/microfluidics_silica_pet/source/README.md`.

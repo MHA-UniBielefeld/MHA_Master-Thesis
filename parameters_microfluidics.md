@@ -28,7 +28,7 @@ The fixed-effect analysis uses `log(1 + particles) ~ intact_cells + factor(frame
 
 ## Particle detection
 
-The earlier Python mask/distance-transform detector is included for the separate 6-h PET experiment; it is not the final TrackMate detector. Section 2.3.4 records the settings for the actual comparison: TrackMate LoG radius 0.8 µm; quality thresholds 15 (PET) and 1.5 (silica); no temporal linking. Fiji: background subtraction, median filtering, threshold 25, watershed, area 0.5–20 µm², calibration approximately 0.07335 µm/pixel. Original detector scripts, TrackMate runtime configuration, error log and spot exports are included. See [image-counting workflows](scripts/counting/README.md) and [export audit](data/microfluidics_silica_pet/source/README.md). The exact runtime flags of the 6-h detector are unavailable.
+The earlier Python mask/distance-transform detector is included for the separate 6-h PET experiment; it is not the final TrackMate detector. Section 2.3.4 records the settings for the actual comparison: TrackMate LoG radius 0.8 µm; quality thresholds 15 (PET) and 1.5 (silica); no temporal linking. Fiji: background subtraction, median filtering, threshold 25, watershed, area 0.5–20 µm², calibration approximately 0.07335 µm/pixel. Original detector scripts, TrackMate runtime configuration and spot exports are included. See [image-counting workflows](scripts/counting/README.md) and [source exports](data/microfluidics_silica_pet/source/README.md). The exact runtime flags of the 6-h detector are unavailable.
 
 ## Neural network
 

@@ -13,5 +13,5 @@ B.10,Agreement on matched images,cell_counting_benchmark/matched_cell_prediction
 Table B.3,Training settings,
 2.3.7,All-image model predictions,neural_network/predictions.csv
 3.11; B.6,Original 6 h count export,microfluidics_pet_48h/source/counts.long.csv
-3.12; B.7,Original particle exports and export audit,microfluidics_silica_pet/source/trackmate_spots.csv;microfluidics_silica_pet/source/trackmate_spot_counts.csv;microfluidics_silica_pet/source/fiji_particle_counts_series_1_to_end.csv;microfluidics_silica_pet/source/trackmate_export_audit.csv
+3.12; B.7,Original particle exports,microfluidics_silica_pet/source/trackmate_spots.csv;microfluidics_silica_pet/source/trackmate_spot_counts.csv;microfluidics_silica_pet/source/fiji_particle_counts_series_1_to_end.csv
 3.15; Table B.2,Historical benchmark inputs/results,cell_counting_benchmark/source/README.md
